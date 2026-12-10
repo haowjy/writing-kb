@@ -79,5 +79,4 @@ How Mega Darkrai, Cresselia and Gardevoir figure in Ashura's succession is
 open; see [Ashura](../../../../planning/saga-threads/ashura.md).
 
 Hoopa may later navigate an existing distortion but cannot replace Darkrai as
-the cause. The Loyal Three are corrupted; a Pecharunt/Toxic Chains mechanism
-remains an unselected possibility, not established story lore.
+the cause. The Loyal Three are corrupted.

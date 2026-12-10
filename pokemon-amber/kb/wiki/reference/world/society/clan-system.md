@@ -94,6 +94,5 @@ Substantial individual pages:
 - [Team Rocket](../../organizations/team-rocket.md) --- TR origin in Silvertail rejection
 - [Aura and Bonds — Mechanics](../systems/aura.md) --- clan training as aura cultivation method
 - [Kanto–Johto Colonial Integration and First Kanto Secession](../history/kanto-johto-unification-war.md) --- post-war tensions
-- [Evolution of Pokemon Gyms](../history/gym-evolution.md) --- gyms possibly influenced by clan specializations
 - [International institutions](international-institutions.md) --- newer bodies with different sources of authority
 - [Project X](../../organizations/project-x.md) --- selective elite compact that overlaps with, but does not encompass, old houses

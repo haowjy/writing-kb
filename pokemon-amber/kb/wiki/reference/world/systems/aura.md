@@ -69,8 +69,6 @@ Current expressions (Age 14+):
 
 She doesn't know it's unusual. She's normalized it. Nobody identifies it for her until the post-4Ever conversation with Oak (Arc 4, age 14).
 
-Peak expressions are TBD --- details to be developed in later arc planning.
-
 ### What's Not Known
 
 - The full ceiling of Amber's development
