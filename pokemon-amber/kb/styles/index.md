@@ -43,3 +43,4 @@ guidance does not resolve disagreements between chapter prose and plans.
 - [Mechanical tics](../issues/mechanical-tics.md)
 - [Repeated body-override explanation](../issues/body-override-comedy.md)
 - [Battle-scale spectacle](../issues/battle-scale.md)
+- [Backpack provenance and the Chapter 1 title](../issues/backpack-provenance-and-ch1-title.md)

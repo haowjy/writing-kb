@@ -19,7 +19,7 @@ What later books need after The Perfect Family (ch1–17.5) and the four Pallet 
 
 Same person as before the skip. She wanted to explore the world of Pokemon — childhood dream — and that curiosity got her into trouble.
 
-[ch17]: when Oak mentions a trainer journey, she asks when she can leave.
+When Oak mentions a trainer journey, she asks when she can leave [ch17].
 
 After four years she still wants that. She belongs at Oak's ranch. School stays thin; she is a loner among classmates.
 
