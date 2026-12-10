@@ -41,14 +41,11 @@ Erika is working toward officially becoming Celadon's gym leader. The obstacles 
 
 Rocket has significant presence — Game Corner as a front operation, deeper institutional reach into the Factory Ward. Their interest in Erika's position (or the vacuum around it) is part of the arc's tension.
 
-The Factory Ward is Rocket's recruiting ground and operational base. Sludge Fever may or may not be directly linked to Rocket operations — or it could just be industrial pollution the city ignores. Either way, Rocket thrives in the gap the noble families created.
+The Factory Ward is Rocket's recruiting ground and operational base. Whether Sludge Fever comes from Rocket operations or from industrial pollution the city ignores is not chosen; either way, Rocket thrives in the gap the noble families created.
 
 ### Vee's Role
 
-Vee is somehow connected to the Erika plotline — possibly:
-- Vee has information about Rocket's Celadon operation from its time as a test subject
-- Vee as evidence of what Rocket is doing in the city, which Amber uses to support Erika
-- Vee's presence during the Rocket escalation (first encounter) is what pulls Amber into the larger Celadon politics
+Vee is connected to the Erika plotline; how is not chosen.
 
 ## Two-Visit Structure
 

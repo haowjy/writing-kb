@@ -15,7 +15,6 @@ The forged documents are **NOT the departure catalyst.** Amber leaves because sh
 
 - **Background legal tension:** Amber's identity is built on forgeries that could unravel
 - **Identity-security subplot:** The forgery creates ongoing vulnerability
-- **Possible Team Rocket angle:** If TR investigates Amber's identity, the forged documents are a thread they could pull (note as option, not committed)
 
 ## Why This Still Matters
 
@@ -24,7 +23,7 @@ The forged documents are **NOT the departure catalyst.** Amber leaves because sh
 
 ## Resolution Path (Eventual)
 
-- Oak works to prove forgery (still valid)
+- Oak works to prove forgery
 - Takes guardianship himself
 - Amber's identity regularized without exposing her origin
 
@@ -34,7 +33,6 @@ The forged documents are **NOT the departure catalyst.** Amber leaves because sh
 - Legal system not equipped to handle clone identity
 - Any investigation risks exposing Amber's true nature
 - Oak must be careful not to reveal too much while helping
-- Team Rocket could use identity records as leverage (option)
 
 ## Related Files
 
