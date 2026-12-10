@@ -24,7 +24,7 @@ Pallet already completed that. The journey does not automatically get a second i
 - Buffer: what it wants/can hold; fades in 1–3 days; ~10 before jumble. Fuji's list is gone. Ditto does not want that drilling.
 - Ranch sharing already happened. Jealousy of Amber paying attention to other Pokemon is not a new beat. If jealousy exists, it has to be about a Pokemon joining *her party*.
 - Ditto is not Amber's universal tactical answer. Agency is refusal, form choice, and whether to recopy something dangerous.
-- No delayed Arcanine-form reveal. Dropped.
+- No delayed Arcanine-form reveal.
 - The Mew connection, if named at all, is much later — not Kanto year 1.
 - Amber treats Ditto as a normal game-Ditto: transform what's in front of you. She does not know it can hold forms. She finds that out on the road after the timeskip, not during the ranch years. She still does not know why. Ditto does not want protocol drilling.
 

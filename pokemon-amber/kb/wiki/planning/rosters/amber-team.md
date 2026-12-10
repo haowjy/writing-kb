@@ -197,28 +197,6 @@ Hard rule: Ditto thefts resolve fast as bottle episodes to showcase Ditto's agen
 
 ---
 
-## Security Protocols (Training Beats)
-
-- Ball PINs + rolling codes; Faraday pouch for active balls in crowds.
-- Anti‑snatch leashes at docks/rooftops; decoy belts/dummy balls in markets.
-- "Break capture" drills: resist forced recall; sprint‑to‑crowd protocols.
-- Handler habits: buddy system at night; encrypted notes (no "Ditto" on paper).
-
----
-
-## Sacrifice/Death Policy (Extreme, Optional)
-
-Use once, if at all; aim for necessity and aftermath over shock.
-
-- **Electrode** — Trained self‑destruct to halt chemical fire/tunnel collapse. Clear consent; legal/ethical investigation; visible policy change after.
-- **Shedinja** — Fragile guardian shatters protecting a civilian/Amber. Symbolic; avoids killing a long‑bonded partner.
-- **Murkrow/Honchkrow** — Rooftop extraction fatality (if dark urban arc). Focus on chosen family, cost of shadows.
-- **Croagunk/Toxicroak** — Toxin neutralization at personal cost. Ties directly to role; spurs Ranger reforms.
-
-Alternatives: medical retirement/sanctuary, permanent transfer to orgs, or ecological release.
-
----
-
 ## Region Plan & Transitions
 
 - **Indigo Year 1** — Licensing, Oak-supported departure. Early Amber core: Ditto, Caterpie, and Teddiursa as custody permits. The younger Charcadet remains Alonso's Pokemon through most of Kanto, chooses Amber near the end of the journey, and is stolen during 4Ever shortly afterward. Alonso entrusts Charcadet to Amber and leaves for his next adventure, leaving Amber and Kyle as the late-Kanto duo. Teddy/Ursaring payoff remains tied to the mother-Ursaring rescue debt. Amber enters her first conference without Charcadet.
