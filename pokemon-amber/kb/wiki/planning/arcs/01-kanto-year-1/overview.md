@@ -158,5 +158,5 @@ not a Jessie-and-James comedy duo.
 
 - [Saga overview](../../saga-overview.md)
 - [Mewtwo / Ambertwo](../../saga-threads/mewtwo-ambertwo.md)
-- [Giovanni / Fuji jail scene](../00-perfect-family/giovanni-fuji-jail.md)
+- [Dr. Fuji after the detention block](../../../reference/characters/humans/dr-fuji.md#after-the-detention-block-drafting)
 - [Amber's roster](../../rosters/amber-team.md)

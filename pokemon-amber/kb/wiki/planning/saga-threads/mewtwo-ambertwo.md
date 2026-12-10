@@ -88,5 +88,5 @@ That's the spine.
 - [Arc 1: Kanto (Year 1)](../arcs/01-kanto-year-1/overview.md) — Route 1 Mew encounter followed by the post-Viridian Route 2 cave mini-arc
 - `story/ch21/plan.md` through `story/ch27/plan.md` — physically reorganized sequence: Route 1 Mew/Kyle, Viridian, then the Route 2 cave and Dungeon
 - [Saga Overview — Full Arc Structure](../saga-overview.md) — Arc 12+ future Unova / Genesect entry
-- [Giovanni–Fuji Jail Conversation Planning (Rev B)](../arcs/00-perfect-family/giovanni-fuji-jail.md) — Fuji's extraction, Mewtwo #2 context, two-Mewtwo distinction
+- [Dr. Fuji after the detention block](../../reference/characters/humans/dr-fuji.md#after-the-detention-block-drafting) — Fuji kept off the books, his part in Mewtwo #2, his later escape
 - [Mewtwo](../../reference/characters/pokemon/legendary-mythical/mewtwo.md) — Mewtwo character page
