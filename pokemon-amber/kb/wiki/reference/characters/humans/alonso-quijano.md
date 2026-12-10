@@ -2,7 +2,7 @@
 
 A **Paldean commoner** and independent adventurer, age 17. He travels alone: he came from Paldea to Kanto because reports said many Mystery Dungeons were being discovered there, and the trip cost nearly all of his money. Paldea's [noble- and knight-dominated journey tradition](../../world/society/paldea-knighthood.md) locked him out of the zones, expeditions, and tournaments where a name is made; Kanto's unclaimed Dungeons looked like a frontier where a commoner could make one. He dreams of becoming the **Greatest Adventurer**. Ironically, he embodies the better knightly virtues — courage, loyalty, worthiness, and going where someone has to go — more sincerely because he is not performing knighthood. His personality and actions carry the ideal, not his diction.
 
-His exact family origin remains **open**: farmer family versus disgraced former house, living parents versus orphan. His exact family motive for leaving is likewise open. Do not write him as a minor noble or as someone whose parents demand knighthood.
+His family origin and his family motive for leaving are open. Do not write him as a minor noble or as someone whose parents demand knighthood.
 
 ## Role in Story
 

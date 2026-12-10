@@ -30,9 +30,6 @@ of personal stasis. The timing and consequence of his escape, his first reunion
 with Amber, and any return to Ashura are open, because Ashura's succession
 model is not chosen; see [Ashura](../../../planning/saga-threads/ashura.md).
 
-An Ashuran unifier, dispossessed heir, or returning claimant role remains
-possible, but Alexander's political outcome is open.
-
 ## Open
 
 - the breach's exact physical route, immediate trigger, and how much Alexander understood before crossing;
@@ -45,4 +42,3 @@ possible, but Alexander's political outcome is open.
 ## Cross-Refs
 
 - [Ashura saga thread](../../../planning/saga-threads/ashura.md)
-- [Ashura](../../../planning/saga-threads/ashura.md)

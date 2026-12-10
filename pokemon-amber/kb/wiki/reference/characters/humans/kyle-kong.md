@@ -290,7 +290,6 @@ can then be reinterpreted as another injustice committed against him.
   traveling north when he encounters the Rocket grunts and Mew.
 
 ### Team By Tournament (Year 1)
-- Likely 5-6 Fighting-types
 - Mankey's evolution to Primeape and eventual tragic Annihilape are settled as
   a long direction; whether either evolution occurs before the Sabrina match
   remains open
@@ -540,12 +539,7 @@ did not. This is an early wound, not evidence that Kyle lacks potential.
    - Exact timing, final decision, and who operates the unofficial Dojo
      afterward remain open.
 
-4. **Sabrina relationship development?**
-   - Remains rivals only?
-   - Eventual friendship/respect?
-   - Both grow beyond gym politics?
-
-5. **Personal journey?**
+4. **Personal journey?**
    - Settled dream: become strong enough to do whatever he wants.
    - His first self-chosen direction is continuing the journey with Amber;
      exact destinations and how that dream matures remain open.
