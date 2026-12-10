@@ -23,28 +23,13 @@ The point is not bureaucratic realism. The point is dislocation.
 - If she has equipment, it should be partly unusable or only marginally useful in mundane Earth conditions.
 - Pokemon media should feel **hollow and painful** to her. Games, anime, and cards are only a child's map of the living world she now knows, not a substitute for it.
 
-## Current Preferred Handoff Into Alola
+## Handoff Into Alola
 
-The current preferred version is:
-
-- Amber is recovered during **Aether Ultra Wormhole experiments**.
-- Her survival as a humanoid cross-world anomaly gives **Lusamine** hope that **Mohn** could still be alive somewhere.
-- Lusamine focuses on Amber because Amber proves cross-world survival is possible and carries memories of another world.
-- Amber's recovery either destabilizes the experiment or coincides with the threshold failure that follows.
-- Another wormhole event then leads into the **Lusamine / Nihilego** crisis.
-- In the aftermath, Aether blames or fears Amber as an anomaly, contaminant, saboteur, or Ultra Beast-adjacent risk.
-
-The technical chain is still open. The durable part is that the extraction does **not** restore Amber to safety. It hands her directly into an Alola arc built on suspicion, exhaustion, and flight.
-
-## Real-World Echo Beat
-
-One preferred symbolic beat is Amber reaching her old dorm, belongings, or an equivalent piece of her former life and encountering an old Pokemon game, emulator, or DS cartridge. The save or battle state may echo her Chapter 1 Gyarados fear in some humiliating, game-logic way.
-
-This beat should remain **narrative rhyme, not magical causation**. Aether detects or locks onto Amber because of Amber herself — body, residue, dimensional signature, or related trace — not because of the game.
+Aether recovers Amber during its Ultra Wormhole experiments, into the Lusamine / Nihilego crisis; the [Alola overview](overview.md#aether--lusamine-crisis-window) owns that handoff and the real-world echo beat. This page covers only how Amber is displaced.
 
 ## Why This Fits the Existing Lore Direction
 
-Conversation research pointed toward a useful support structure from **Legends Z-A / Mega Dimension / Hyperspace Lumiose** material:
+The story leans on **Legends Z-A / Mega Dimension / Hyperspace Lumiose** material:
 
 - spatial distortion and dimensional instability around Mega phenomena
 - Hoopa / hyperspace language in Kalos-side lore
@@ -60,9 +45,6 @@ This is support, not a total canon lock on the exact mechanism.
 - Does Amber fall straight into the mundane world, or through a brief Ultra-space-like transit first
 - How much Darkrai-, dream-, or later kingdom-adjacent residue should still matter in the broader dimensional ecology, even if it is no longer the direct trigger
 - How does Aether detect or target her specifically
-- How long does Amber spend in the mundane world before Aether recovers her
-- Does Amber's arrival directly destabilize the experiment, or does it happen during an already unstable threshold
-- Is Lusamine best framed as pulled into, corrupted by, or partially merged with Nihilego
 
 ## Relationship to Other Arcs
 
