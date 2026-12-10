@@ -71,26 +71,12 @@
 - Heracross: judged for not being the brawler everyone expects
 - Amber: adult mind in teen body, clone passing as human
 - Kyle: pressure to prove family worth
-- Charcadet: unsettled future shape (Armarouge or Ceruledge?)
+- Charcadet: who shapes its fire --- Alonso's starter becomes Armarouge; Amber's younger Charcadet becomes Ceruledge under Rocket
 
 **Drama from:** Being misjudged, finding your own way despite expectations
 
 ### 6. Drive Spectrum: Obsession, Ambition, Duty, Survival
 **Central thematic current:** the main protagonists are organized by different kinds of drive, not by a single flat idea of "obsession." See [Drive Spectrum](drive-spectrum.md) for the working framework.
-
-- Amber: circumstance → survival/control → attachment → protection/greatness → worthiness
-- Alonso Quijano: chosen adventuring ideal → plainspoken courage → the self-chosen quest
-- Kyle: inherited duty → earned victory → chosen adventure
-- Mary: ambition/service → authority with compassion
-- Erika: ambition → civic duty
-- Oak: old adventuring fire → bond research obsession
-- Sabrina: raw psychic power without drive; greatness as burden/asymmetry
-- Fuji: grief → possession → destructive obsession
-- Giovanni: trauma/nationalism → conquest-drive
-- Charcadet/Ceruledge: becoming refracted through loyalty, theft, and imposed purpose
-- Mewtwo: obsession's product seeking autonomy
-
-**Not moralized:** The story examines the shape of drive rather than judging ambition itself. Wanting to become great is central — it's what you want greatness for, and what you become while pursuing it, that determines the outcome.
 
 **Drama from:** Different drives colliding, characters recognizing themselves in enemies, inherited missions becoming chosen ones, and Amber's question of whether her drive matures into protection/worthiness or curdles into control.
 
