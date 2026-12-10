@@ -127,33 +127,12 @@ As a Pallet Town native who became Champion and established his lab here, Oak ho
 
 ## Role in Story
 
-Pallet Town becomes a central location in Chapters 11-18:
-
-**Chapter 11:**
-- Dr. Fuji brings Amber to Delia's home, forcing confrontation about their shared past
-- Fuji abandons Amber in Delia's garden
-- Introduction of Stephen Ketchum and young Ash ([Ch.11](https://github.com/haowjy/pokemon-amber/blob/main/story/ch11/chapter11.md))
-
-**Chapter 12:**
-- Amber's brief time living with the Ketchum-Oak family
-- Domestic life in Pallet Town
-- Stephen's past as trainer hinted at ([Ch.12](https://github.com/haowjy/pokemon-amber/blob/main/story/ch12/chapter12.md))
-
-**Chapter 13:**
-- Stephen murdered by Dr. Fuji on forest path outside town
-- Fuji's delusional plan to "recreate" his family
-- Town's peaceful atmosphere shattered ([Ch.13](https://github.com/haowjy/pokemon-amber/blob/main/story/ch13/chapter13.md))
-
-**Chapter 14-15:**
-- Dr. Fuji's attack on Ketchum home
-- House burned down
-- Battle between Oak and Fuji in residential area
-- Community witnesses the violence
-- Officer Jenny and local police respond ([Ch.14-15](https://github.com/haowjy/pokemon-amber/blob/main/story/ch14/chapter14.md))
-
-**Chapter 17:**
-- Hospital aftermath of Fuji's attack
-- Oak returns Ditto to Amber and begins the transition into formal mentorship
+Pallet Town is the setting of chapters 11--18. Fuji abandons Amber in Delia's
+garden [ch11], murders Stephen on the forest path outside town [ch13], and burns
+the Ketchum home before Oak stops him [ch14]--[ch16]; the chapter-by-chapter
+record is in the [timeline](../../../continuity/timeline.md) and the
+[forest path](../../../continuity/events/3-forest-path-incident.md) and
+[Pallet attack](../../../continuity/events/4-pallet-attack.md) events.
 
 **Four-year Pallet gap and Chapter 18:**
 - Amber attends middle school but spends most afternoons, weekends, and school
@@ -194,4 +173,3 @@ While small, Pallet Town holds regional importance due to Oak's lab and his role
 - Fishing industry expanded from canon's basic fishing into active port economy
 - Oak being Pallet Town native who returned to establish lab (implied in canon, made explicit here)
 - Community dynamics and multiple residents necessary for Chapters 11-18 events
-- Town experienced tragedy when Dr. Fuji's violence destroyed the Ketchum home and murdered Stephen

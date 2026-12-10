@@ -54,13 +54,6 @@ The Factory Ward is what "garden city" really means — a city that cultivates b
 
 Erika's decision to treat Hiro for free, in secret, shows she sees the problem. Whether she'll fix it when she has power — or whether the system will absorb her too — is the Celadon arc's central question.
 
-## Open Questions
-
-- How deep is Rocket's institutional reach in the Factory Ward?
-- Is Sludge Fever directly caused by Rocket operations, or is it just industrial pollution the city ignores?
-- Does Erika's path to GL require her to confront the Factory Ward problem, or can she take the title while leaving the system intact?
-- Does the Factory Ward have its own informal power structures (community leaders, underground economy)?
-
 ## Citations
 
 - Factory Ward conditions, Hiro's illness, Erika's treatment: [Ch10][ch10]

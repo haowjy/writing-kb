@@ -87,35 +87,13 @@ Celadon demonstrates extensive Pokemon-human integration in daily life:
 
 The city's most prestigious institution. See: [Celadon Gym](celadon-gym.md)
 
-**Services:**
-- Class certification testing (E through A)
-- Rainbow Badge challenges
-- Gym League Challenges
-- Training facilities (₽40 day pass)
-- Ace Challenges (₽100,000)
-
-**Features:**
-- Extensive greenhouse complex with security
-- Multiple indoor training fields
-- Security office with surveillance systems
-- Large staff (30+ trainers)
-
-**Gym Leader:** Vacant — Erika is the leading candidate
-
-Amber's main interactions in Chapters 5-9 occur here, including her greenhouse incident and involvement in the Oddish theft investigation.
+The gym leader post is vacant; Erika is the leading candidate. Amber's greenhouse incident and the Oddish theft investigation happen here [ch5]--[ch9].
 
 ### Celadon Pokemon Center
 
 Major hub for trainers and medical services. See: [Celadon Pokemon Center](celadon-pokemon-center.md)
 
-**Features:**
-- Extensive lobby with multiple wings
-- Medical wing with Chansey staff
-- Job board for quest system
-- Metro station access (underground)
-- Training field access (outdoor, through glass doors)
-
-Amber discovers the quest system here in [Chapter 7](https://github.com/haowjy/pokemon-amber/blob/main/story/ch7/chapter7.md).
+Amber discovers the quest system's job board here [ch7].
 
 ### Celadon Department Store
 
@@ -182,27 +160,9 @@ Celadon prides itself on blending urban development with natural beauty:
 - Gym security actively monitors facilities ([Chapter 8](https://github.com/haowjy/pokemon-amber/blob/main/story/ch8/chapter8.md))
 - Rangers and police maintain order
 
-## Climate & Environment
-
-While not explicitly detailed in current chapters, Celadon's extensive gardens and Grass-type focus suggest:
-- Moderate climate suitable for diverse plant life
-- Adequate rainfall for lush vegetation
-- Seasonal changes (autumn colors visible in [Chapter 5](https://github.com/haowjy/pokemon-amber/blob/main/story/ch5/chapter5.md))
-- Well-maintained green spaces throughout urban areas
-
 ## Role in Story
 
-### Chapters 5-9 Setting
-
-Celadon serves as Amber's primary location during her early exploration:
-
-**Chapter 5:** Amber visits Celadon Gym, discovers she can't afford services, wanders into restricted greenhouse
-
-**Chapter 7:** Amber takes metro to Pokemon Center, discovers quest system, encounters gym trainer Mary regarding theft
-
-**Chapter 8:** Amber is brought to the gym security office, recognizes the Oddish thief from their earlier collision, and meets Erika
-
-**Ongoing:** Celadon remains Amber's home base as she navigates her situation with Dr. Fuji
+Celadon is Amber's home base from [ch3] until Fuji takes her to Pallet in [ch11]; the Oddish heist that runs through it is in [established events](../../../../continuity/events/2-celadon-oddish-heist.md).
 
 ### Thematic Significance
 

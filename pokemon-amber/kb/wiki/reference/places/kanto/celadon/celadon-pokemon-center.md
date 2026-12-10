@@ -182,7 +182,6 @@ Verify and maintain trainer records:
 - Trainer IDs
 - Pokemon registration
 - Quest history
-- League rankings (possibly)
 
 ### Training Field Access
 
