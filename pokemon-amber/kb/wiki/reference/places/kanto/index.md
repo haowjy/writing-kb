@@ -24,4 +24,3 @@
 ## Viridian
 
 - [Viridian Gym](viridian-gym.md)
-- [Viridian Hinterlands](viridian-hinterlands.md)
