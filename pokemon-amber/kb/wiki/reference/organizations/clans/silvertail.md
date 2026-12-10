@@ -59,15 +59,6 @@ The Silvertail clan has one infamous black sheep: the woman who would become Mad
 - TR's organizational competence comes from Silvertail commercial and wartime logistics, networks, breeding programs, and courier knowledge
 - Madame Boss is [Giovanni's](../../characters/humans/giovanni.md) mother; his father was the prior Viridian Gym Leader, not a member of an invented Viridian House
 - Madame Boss retains an autonomous profit/finance faction rather than holding unquestioned authority over Giovanni
-- The clan position is "she doesn't represent us, we wish she'd stop using our name" --- creates ongoing reputational tension
-
-## Story Hooks
-
-- Legitimate merchant favor for Amber
-- Clinic help (Mina is genuinely sympathetic to struggling trainers)
-- Courier services (Kaito)
-- Possible ally against Team Rocket (they have grudge against TR using clan name)
-- Shame/reputational concerns provide leverage
 
 ## Cross-Refs
 
