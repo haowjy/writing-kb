@@ -217,25 +217,10 @@ This scene establishes Erika's core values: she follows her conscience over regu
 **Context:** The gym houses multiple Gloom in its greenhouse facilities:
 - One befriends Amber's Ditto in Chapter 5
 - Referenced as part of the gym's Pokémon roster
-- Likely used for greenhouse cultivation and training
 
-**Potential Role:** May be in various stages of training, some possibly evolving into Vileplume or Bellossom for Erika's eventual full gym leader team.
+### Other Gym Pokémon
 
-### Potential Future Pokémon (Based on Canon)
-
-Given Erika's canonical teams across generations, she will likely acquire:
-
-**Vileplume:** The evolved form of Gloom, featured in nearly every canonical iteration of her team. Excellent for status moves and special attacks.
-
-**Victreebel:** The evolved form of Weepinbell. Canonical ace in many versions, known for powerful Grass/Poison combination and aggressive battle style.
-
-**Jumpluff:** Appears in her Gen II and IV teams. Provides speed and evasion tactics, contrasting with her more defensive Pokémon.
-
-**Bellossom:** Alternative Gloom evolution, featured in her Gen II and IV teams. Offers pure Grass typing and dance-based moves.
-
-**Tangrowth:** Evolution of Tangela in later generations. Would represent the culmination of her current Tangela's growth.
-
-**Other Grass-types in Gym:** The story mentions the gym has multiple Grass-types including:
+The gym's other Pokémon seen so far:
 - Oddish (multiple, including the one Kaede stole)
 - Bellsprout (Mary's partner, possibly others)
 - Vileplume (chased Kaede during her theft)
@@ -247,7 +232,6 @@ Given Erika's canonical teams across generations, she will likely acquire:
 The gym produces HP UP vitamins using specific Pokémon spores:
 - Kayla almost reveals that Oddish "isn't even" the Pokémon used for current production
 - The actual species is kept secret for proprietary reasons
-- Likely candidates: Vileplume, Gloom, or possibly Tangela spores
 - Erika oversees this production, suggesting business/pharmaceutical management skills
 
 ## Relationships
@@ -390,18 +374,12 @@ These skills suggest she's being groomed for gym leadership through comprehensiv
 - Political savvy (publicity value)
 - Team management (coordinating Mary, providing direction)
 
-**Future Potential:**
-- Official Gym Leader succession
-- Full canonical team development (Victreebel, Vileplume, etc.)
-- Potential conflict between compassionate instincts and League regulations
-- Relationship development with Kaede as friend vs. potential Team Rocket member
-- Mentoring role for younger trainers like Amber
 
 ## Status
 
 **Current Position:** Senior Gym Trainer at Celadon Gym, working toward Gym Leader position
 
-**Team Development:** Has at least Weepinbell, Tangela, and access to multiple Gloom. Needs to evolve and acquire additional Pokémon for canonical team completion.
+**Team Development:** Has at least Weepinbell, Tangela, and access to multiple Gloom.
 
 **Character Resolution:** The Oddish theft case concludes successfully with compassionate resolution, likely helping her "gym leader claim" with the board. Her future official succession remains potential story development.
 
@@ -417,22 +395,6 @@ These skills suggest she's being groomed for gym leadership through comprehensiv
 
 **Healthcare Access:** Her provision of free medical care highlights gaps in the Pokémon world's healthcare system and suggests gyms may serve unofficial social welfare functions.
 
-## Future Story Potential
+## Future Direction (drafting)
 
-Several threads remain open for Erika's continued development:
-
-**Gym Leader Succession:** When and how will she officially become leader? What obstacles remain?
-
-**Kaede Relationship:** Strangers from the heist --- Kaede later becomes TR, blames Erika. Arc 6 reunion is a key Celadon beat.
-
-**Mary's Redemption:** As Mary's mentor, Erika will likely play a role in resolving her suspension.
-
-**Team Development:** Evolution of Weepinbell to Victreebel, Tangela to Tangrowth, acquisition of Vileplume, etc.
-
-**Corporate Espionage:** Her theory about competitors trying to steal HP UP formula could develop into actual industrial conflicts.
-
-**Board Politics:** The mysterious "board" could become antagonistic to her compassionate rule-bending.
-
-**Regional Influence:** As future Gym Leader of Kanto's commercial capital, she'd have significant political and economic power.
-
-The character remains rich with potential while having completed a satisfying arc demonstrating her leadership qualities and moral compass.
+Kaede and Erika are strangers after the heist. Kaede later joins Team Rocket and blames Erika; their reunion is a key beat of the second Celadon visit (see [Celadon arcs](../../../planning/arcs/02-06-celadon/overview.md)).
