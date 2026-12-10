@@ -132,7 +132,7 @@ Chronological, reader-focused summary of events so far. Citations link to `story
 - In a Viridian detention cell, Giovanni and Blaine visit Fuji; Blaine reveals the Magmar was his and sets his own Magmar on Fuji.
 - Hours later the detention block explodes; Lance, arriving, sees a man vanish into a dead-end alley.
 
-## Chapter 18 (draft, being rewritten)
+## Chapter 18 (draft)
 - Four years after ch17. Oak gives Amber the starter speech alone in the lab; the three cohort Pokeballs (Cyndaquil, Eevee, Electrike) are for this year's graduates, not her.
 - Oak registers Ditto on Amber's trainer license, which allows three active Pokemon; Amber declines a starter.
 - The rest of the chapter (goodbye round, Mega Stone, lab party, walk home, dawn departure) is planned, not written.

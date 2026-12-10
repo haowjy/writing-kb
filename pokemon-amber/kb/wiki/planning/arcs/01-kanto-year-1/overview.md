@@ -14,7 +14,7 @@ An episode is a named cluster of chapters.
 
 | Episode | Chapters | State |
 |---|---|---|
-| Pallet departure | ch18 | Draft being rewritten; [plan](https://github.com/haowjy/pokemon-amber/blob/main/story/ch18/plan.md) |
+| Pallet departure | ch18 | Scene 1 (Oak's sendoff) drafted; goodbye round, lab party, walk home and departure planned; [plan](https://github.com/haowjy/pokemon-amber/blob/main/story/ch18/plan.md) |
 | Route 1 | ch19–21 | Planned: failed Pidgey chase, Caterpie's peaceful catch, then Kyle, a few Rocket grunts and a playful Mew |
 | Viridian | ch22 (count open) | Passage with Kyle before Teddiursa or Alonso appear; city and Gym beats open |
 | Route 2: Teddiursa and the cave | ch23–26 | Planned: Alonso's rescue, Teddy's ask, the captive Ursaring extracted, collapse, Mystery Dungeon, Giovanni's Nidoking test |
