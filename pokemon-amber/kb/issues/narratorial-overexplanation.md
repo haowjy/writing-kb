@@ -18,8 +18,14 @@ reader's room to infer.
 - Ch. 11 labels the confrontation with "words fell like broken glass" and
   "this broken family tableau" after the dialogue and staging already carry
   the conflict. [ch11]
-- Ch. 14 explicitly contrasts Amber's adult mind with bodily delight, then
-  returns to the same framing around the syrup scene. [ch14]
+- Ch. 14 contrasts Amber's adult mind with bodily delight ("My adult mind
+  registered it as overwhelmingly saccharine, but my body responded with pure
+  delight"), then returns to the same framing around the syrup scene. [ch14]
+  The contrast can work once. The risk is the repeated explanation, not the
+  hunger, small-body sensation or childlike enjoyment: keep the bodily
+  experience when it carries comedy, character or warmth, and don't treat
+  physical pleasure as something Amber has to apologize for. Watch for the same
+  frame in later domestic comedy.
 - Ch. 17 captions visible shifts as warmth vanishing, a guarded look, and
   "the vast emptiness in her eyes." [ch17]
 
