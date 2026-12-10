@@ -113,3 +113,13 @@ central antagonist rather than becoming the host of a villain boss rush.
 - [The Mewtwo Thread](mewtwo-ambertwo.md)
 - [Mystery Dungeon Instability and Exploration](mystery-dungeon-instability.md)
 - [Alola / Aether / Ultra Space](../arcs/14-dimensional-displacement-alola/overview.md)
+
+## Research (not canon)
+
+Agent research on Giovanni's game canon, real-world inspirations, and how the
+written chapters could foreshadow a Champion run. It assumes Giovanni wins the
+Championship, which the author hasn't chosen; use it for sources and options,
+not direction:
+[canon](../../../../work/giovanni-re-exploration/reports/giovanni-canon.md),
+[inspirations](../../../../work/giovanni-re-exploration/reports/giovanni-inspirations.md),
+[foreshadowing](../../../../work/giovanni-re-exploration/reports/giovanni-foreshadow.md).
