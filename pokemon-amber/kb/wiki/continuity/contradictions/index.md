@@ -1,3 +1,4 @@
 # Contradiction Index
 
-- [Currency notation](currency-notation.md) — settled USD-like Pokédollar purchasing-power scale
+Record here a fact two chapters state differently, with both citations, until a
+revision settles it. None are open.
