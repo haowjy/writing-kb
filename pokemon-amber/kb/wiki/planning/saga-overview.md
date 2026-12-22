@@ -3,7 +3,9 @@
 **Status:** drafting
 
 High-level map of Amber's journey from start to peak. Individual arc files contain detail. This document is the structural skeleton.
-Late-saga ordering from Sinnoh onward is current planning direction, not locked scene-by-scene canon.
+The planning hierarchy runs from changeable high-level **arcs** (intended as the organizational structure for **"books"**) down to **named-cluster episodes** (multi-chapter clusters) and individual **chapters**. Late-saga ordering from Sinnoh onward is current planning direction, not locked scene-by-scene canon.
+
+For now, **recurring rivals** work well across tournaments while low-level **antagonists rotate** across kinds of opposition; see the [Kanto Year 1 overview](arcs/01-kanto-year-1/overview.md).
 
 ## Age Reference
 
@@ -32,6 +34,15 @@ Late-saga ordering from Sinnoh onward is current planning direction, not locked 
 ---
 
 ## Arc Map
+
+### Arc 0 — The Perfect Family (`ch1–17.5`)
+**Amber age:** 10 | **Region:** Kanto (Cinnabar, Celadon, Pallet Town)
+
+Awakening from Fuji's clone lab during Mewtwo's escape, Celadon life and Oddish heist, Fuji's violent unraveling in Pallet Town, Oak's intervention, and Fuji's off-page Viridian disappearance. Followed by the four Pallet years before the journey begins at ch18.
+
+See: [The Perfect Family](arcs/00-perfect-family/overview.md) and [Arc 0 Handoff](arcs/00-perfect-family/handoff.md).
+
+---
 
 ### Arc 1 — Kanto: Journey Start
 **Amber age:** 14 | **Region:** Indigo (Kanto)

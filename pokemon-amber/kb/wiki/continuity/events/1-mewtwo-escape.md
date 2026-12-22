@@ -10,3 +10,4 @@ Mewtwo awakens and escapes Fuji's laboratory beneath a mansion, triggering catas
 
 ## Aftermath
 - Fuji forges Amber's identity records; he hires Domino, who finds Delia for him. ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
+- Off-page across Kanto, repeated overpowering psychic disturbances and destruction erupt as Team Rocket operatives track and clash with Mewtwo trying to recapture it. Both Team Rocket and Champion Lance independently follow those disturbances, leaving Lance exhausted for weeks by `[ch17.5 draft]` while he conceals the true cause from Oak.

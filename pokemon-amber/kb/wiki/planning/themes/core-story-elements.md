@@ -138,8 +138,10 @@ These emerge from story events without needing to be stated:
 - Meditation on what makes something "real"
 - Existential questions about creation vs. choice
 - Thematic statements about personhood
+- **"Legacy" as a core saga theme** --- rejected because it feels too thin and too much like *One Piece*, undermining the premise that Amber is not a chosen-one protagonist carrying inherited destiny and must work for everything she earns
 
 **This story IS about:**
+- Partially fun wish fulfillment --- a Pokemon fan transported into the Pokemon world, meant to be fun, with Amber slightly OP because she knows the future and knows so much about Pokemon from the outside --- balanced by real hardships
 - Characters connecting on the road
 - Secrets causing complications
 - Semi-lighthearted adventure with darkness in the background

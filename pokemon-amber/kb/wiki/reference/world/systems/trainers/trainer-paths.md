@@ -2,7 +2,9 @@
 
 ## The Journey as College
 
-The trainer journey functions as the cultural equivalent of college — a multi-year rite of passage that signals competency, discipline, and character to future employers, institutions, and society at large.
+The trainer journey functions as the cultural equivalent of college — a multi-year rite of passage that signals competency, discipline, and character to future employers, institutions, and society at large. For now, the broader education ladder is also aged down: graduates leave middle school at 14 (often on loans), and earning enough Gym badges also qualifies a youth for admission to better vocational high schools afterward.
+
+**Common people without Pokemon connections:** For now, ordinary daily life in the Pokemon world is materially harder for common people who lack connections with Pokemon, which later gives Giovanni a populist political base.
 
 **Historically:** Only wealthy families could afford to send a child out for years with Pokemon, gear, and living expenses. The journey was a mark of elite status, not a common path.
 
@@ -89,9 +91,15 @@ The economic pressure points that differentiate paths. See [Economy & Currency](
 - Private tutors: highest cost tier, individualized instruction
 - Self-taught: free, but slower skill development and no safety net
 
-**Living:**
+**Living & Field Income:**
 - Pokemon Center stays, food, and supplies add up over extended journeys
 - Quest income (Class E-D: ₽50-600 per job) covers basics but accumulates slowly against equipment costs
+- **Official battle wagers:** a standard income source for trainers who win more than they lose. See [Economy & Currency](../../society/economics/index.md).
+
+**Everyday Practice & Starting Reality:**
+- **Common starters:** Most ordinary Kanto graduates who start with a local or family partner have genuinely common species such as Rattata or Pidgey (many graduates do not have a starter yet at graduation). Species like Nidoran are not ordinary starters.
+- **Ordinary sparring venues:** Casual trainer sparring happens at Pokemon Centers, open fields, or Gyms (not city plazas).
+- **Competing Kanto journey routes:** the safer central hub from Vermilion versus the traditional outskirts loop from Viridian, a live debate as Ch. 17.5's hazards spike along the outer routes. See [Kanto Places](../../../places/kanto/index.md).
 
 ## Why Many Trainers Stop at 2-4 Badges
 
@@ -104,7 +112,7 @@ Most trainer drop-off at 2-4 badges is a resource-allocation outcome rather than
 
 ## Social Perception Patterns
 
-Public interpretation of trainer paths is class-coded.
+There is no rigid social prestige hierarchy ranking Gym-trainer programs above independent journeys or trainer schools --- how a trainer's path is judged depends on how well the individual performs. Even so, public stereotypes around paths remain class-coded:
 
 - Academy + Flights: "responsible" and modern.
 - Working-Class / Loan: hardworking but financially fragile.

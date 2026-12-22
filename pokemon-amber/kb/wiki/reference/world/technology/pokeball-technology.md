@@ -34,6 +34,8 @@ See [Trainer Culture --- Historical Evolution & Social Norms](../systems/trainer
 ## Limitations
 
 - Cannot recall fainted Pokemon (see [Pokemon Fainting Mechanics](../systems/pokemon/pokemon-fainting.md))
+- **Status vs. external restraints (for now):** Internal conditions such as poison and sleep persist through Pokeball dematerialization, whereas external physical restraints such as *String Shot* silk are shed when a Pokemon dematerializes
+- **No recognized ball-lockdown technique:** Repeatedly throwing Pokeballs during a chase to temporarily immobilize a fleeing wild Pokemon is not a known or named method because Pokeball prices make it unviable for normal trainers (see [Pokeball Economics & Pricing](../society/economics/pokeball-pricing.md)). For now, a future wealthy trainer may deliberately spam Pokeballs as an extravagant strategy
 - Some legendary Pokemon resist/break balls
 - Stolen balls still respond to original trainer (usually)
 - Ball damage can trap Pokemon or release unexpectedly

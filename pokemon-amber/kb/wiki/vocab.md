@@ -139,6 +139,12 @@ II**: Kitakami is a local setting, not the name of the whole Ashura thread.
 
 ## Organizations and Endgame
 
+### journey *(preferred in-world term)*
+
+Characters --- especially young trainers --- speak of going on a **journey**,
+not "the circuit." Use **journey** in dialogue and narration when referring to
+the standard badge-and-travel rite of passage.
+
 ### adventurer *(cultural and professional identity)*
 
 Exploration and expedition identity, not a trainer license, quest category, or
@@ -153,7 +159,15 @@ Federation](reference/organizations/adventurer-federation.md).
 
 ### International Police *(treaty body)*
 
-Cross-border investigations subject to treaties and host-region cooperation.
+Cross-border investigations and joint operations subject to treaties and
+host-region cooperation. See
+[International Police](reference/organizations/international-police.md).
+
+### Sinnoh Accords *(four-region treaty)*
+
+The four-region treaty negotiated in Sinnoh (`[ch17.5 draft]`) that establishes
+the [International Police](reference/organizations/international-police.md) and
+its alliance. Named after its host region, like the Paris Accords.
 
 ### Project X *(secret elite compact)*
 

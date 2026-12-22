@@ -71,6 +71,10 @@ These keep wild Pokemon populations stable:
 - Makes dungeons/wilderness genuinely dangerous
 - Explains quest system (population management needed)
 
+## Move and Status Mechanics
+
+Game move mechanics can operate in-world when they stay physically grounded. For example, **Facade** doubles its power when the user suffers a status condition, while the underlying status (such as poison) still physically harms the Pokemon rather than stopping its damage [ch16].
+
 ## Show Don't Tell Quick Reference
 
 **Do:**

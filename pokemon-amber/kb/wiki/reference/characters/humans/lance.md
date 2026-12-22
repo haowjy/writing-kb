@@ -4,13 +4,19 @@
 
 Lance is the Blackthorn-associated Johto trainer who became unified Indigo Champion/Protector only recently. He was roughly eight to ten when the first Kanto secession war ended and is approximately twenty-eight to thirty in the story present. At least one intervening Champion held the office between Oak's postwar relinquishment and Lance's accession.
 
-His office represents reunification and the shared Indigo League, not a separate Johto championship imposed on Kanto. Kanto nationalists treat it as proof that Kanto leadership ultimately returned to Johto clan power; Johto and moderate accounts treat it as lawful Indigo authority. His exact accession date and the legal or battle procedure remain open. For now the succession runs Oak, then Pryce as the postwar Champion, then Lance.
+## Appearance, Demeanor, and Private Life
+
+- **Appearance:** Wild spiky red hair and a dark high-collared coat edged in gold over a red, diamond-patterned front, with a broad navy cape whose pale lining shows where it folds [ch17.5].
+- **Public vs. private voice:** Decisive and commanding in public; privately worn down by administrative overload — grinding through call backlogs, falling asleep with his cape still fastened, and muttering about workaholic League officials [ch17.5].
+- **Family and Dragonite:** He shares dry, familiar banter with his Dragonite, which nudges him awake when duty calls [ch17.5]. Drafting, not yet on the page: Lance has a living father he would refer to as his `"old man"`, and an unfinished revenge impulse flickers under his discipline before he cuts it off (the prose keeps only the clenched fist [ch17.5]).
+
+His office represents reunification and the shared Indigo League, rather than a separate Johto championship imposed on Kanto. Kanto nationalists treat it as proof that Kanto leadership ultimately returned to Johto clan power; Johto and moderate accounts treat it as lawful Indigo authority. His exact accession date and the legal or battle procedure remain open. For now the succession runs Oak, then Pryce as the postwar Champion, then Lance.
 
 Giovanni's future challenge for Lance's office is open planning. Whether Lance uses Mega Evolution, wins or loses, and remains unified Champion/Protector afterward is not settled; see [Giovanni and Team Rocket](../../../planning/saga-threads/giovanni-team-rocket.md).
 
-## Oak
+## Oak, Fuji, and Blind Spots
 
-Oak personally remembers Lance as a child from his own Champion years. Lance grew up regarding Oak as a living legend and former Champion. Their present relationship is formal, and political authority can put them in conflict, but Lance's respect should remain visible.
+Oak personally remembers Lance as a child from his own Champion years. Lance grew up regarding Oak as a living legend and former Champion, and knows Oak remains physically sturdy rather than frail. Their present relationship is formal, and political authority can put them in conflict, while Lance's respect stays visible alongside deep postwar distrust.
 
 That respect conceals personal hatred. Lance's older brother died fighting in
 the first Kanto secession war under Oak's opposing leadership. Lance holds Oak
@@ -21,13 +27,16 @@ while hating what Oak's leadership took from him.
 The terms of Oak's pardon bar him from reclaiming or remobilizing Charizard,
 Venusaur, and Blastoise: the former Champion's politically charged wartime
 starter trio. Lance treats the restriction as a necessary guard against
-restoring the force associated with his brother's death, not as a neutral
+restoring the force associated with his brother's death, rather than a neutral
 readiness question. Before Oak's later partial rehabilitation, Lance opposes
-lifting it; growing instability makes him more afraid of restoring that power,
-not more willing to do so.
+lifting it; growing instability makes him more afraid of restoring that power.
+
+- **Kanto divide and Dr. Fuji:** Fuji's name means nothing to him; on the ch17.5 call he reacts to `"A Kantoan scientist"` as a separatist-sensitivity cue, not as a name he recognizes, and he connects it to no file. He flies over the burning Viridian detention block by coincidence on his return from Sinnoh [ch17.5].
+- **Hidden Ditto:** Lance is unaware that Oak deliberately hides Fuji's [Ditto](../pokemon/amber-team/ditto.md) from him during their ch17.5 call — see [Professor Oak](professor-oak.md).
+- **Secret investigations:** Lance has been tracing the strange psychic disturbances [Mewtwo](../pokemon/legendary-mythical/mewtwo.md) #1 leaves across Kanto [ch17.5]; he does not yet know their source — neither he nor the League knows the species or the name Mewtwo.
 
 Oak's later material help against Giovanni or Team Rocket leads authorities to
-relax the restriction, but the public exposure and legal mechanism remain open.
+relax the restriction, though the public exposure and legal mechanism remain open.
 See [Professor Oak](professor-oak.md).
 
 ## Older Brother
@@ -50,14 +59,17 @@ the loss as an improvement to the clan. His later embodiment of Blackthorn's
 Dragon-Master ideal is shaped partly by witnessing what the clan did to someone
 who could not meet it.
 
-## Project X
+## Project X and External Peers
 
 Lance participates in [Project X](../../organizations/project-x.md). Oak was
 never invited: Lance and the Blackthorn leadership consider the former Champion
-dangerous and do not trust him with the compact. Oak nevertheless learned that
-some kind of secret project exists through an undisclosed source; he does not
+dangerous and do not trust him with the compact. Lance knows Oak learned that
+some kind of secret project exists, without knowing [Professor Rowan](professor-rowan.md) is the leak; Oak does not
 know its methods or full membership. Lance's representation and authority remain
 open.
+
+- **Sinnoh leadership:** Lance already knows Sinnoh's reigning Champion, Palmer; they recognize each other without introductions, and Palmer formally welcomes him at the treaty session hosted in Sinnoh [ch17.5]. Cynthia, Sinnoh's unusually young Elite Four member and a mythology specialist, attends; her introduction is planned but not yet on the page (the draft's on-page introduction was cut).
+- **International Police contacts:** Brandon, who reports on the Hoenn Regi giants, is a highly capable but otherwise ordinary Ace Trainer who caught one of the three and accepted an auxiliary International Police field role, rather than a famed established explorer (ch17.5 plan; the briefing introduces him simply as `"An explorer named Brandon"` [ch17.5]).
 
 ## Open Questions
 

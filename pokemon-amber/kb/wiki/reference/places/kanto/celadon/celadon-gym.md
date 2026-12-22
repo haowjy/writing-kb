@@ -256,7 +256,7 @@ The gym's real money-maker. HP UP — the Pokemon health supplement sold at ₽9
 - They switched to Paras tochukaso mushrooms — better efficacy, stronger medicinal properties
 - The formula change is a trade secret. Kayla almost blew it in Ch8: "Oddish isn't even—" before Erika shut her down ([Ch8][ch8])
 - Parasect already lives in the greenhouse (seen in Ch8 security footage chasing Kaede)
-- HP UP is a Pokemon supplement that enhances natural durability over time — it does NOT work on humans and could be dangerous ([Ch10][ch10])
+- HP UP is a rare Pokemon pharmaceutical that permanently increases a Pokemon's HP (which is why it stays at ₽9,800 even on the ₽1≈US$1 scale); it does NOT work on humans and could be dangerous ([Ch10][ch10])
 
 **Kaede's mistake:** She stole the Oddish thinking its spores were the key HP UP ingredient, hoping to "extend [Hiro's] life." She was wrong on two counts — wrong Pokemon (it's Paras now, not Oddish) and wrong species (HP UP doesn't work on humans). But Oddish's Sweet Scent spores did genuinely ease Hiro's Sludge Fever breathing, which is why Erika let the Oddish stay.
 

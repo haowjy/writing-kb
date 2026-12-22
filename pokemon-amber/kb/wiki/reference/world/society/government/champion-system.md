@@ -30,6 +30,10 @@ Giovanni believes the title's martial and popular legitimacy could help Kanto se
 
 Oak's brief title made him a Kanto-separatist symbol. He later abandoned secession, supported the postwar settlement and reunification, and relinquished office. At least one intervening Champion served before Lance's recent accession, showing that the office cannot be treated as unchecked sovereignty. For now the succession runs Oak, then Pryce as the postwar Champion, then Lance; exact accession procedures are open.
 
+## Other Regional Champions (Story Present)
+
+In Sinnoh at `[ch17.5 draft]`, **Palmer** is the reigning Sinnoh Champion (already acquainted with Lance) and **Cynthia** is Sinnoh's newest and youngest Elite Four member rather than Champion yet; she succeeds Palmer later. See [Sinnoh](../../../../planning/arcs/12-sinnoh/overview.md).
+
 ## Cross-References
 
 - [Kanto–Johto Colonial Integration and First Kanto Secession](../../history/kanto-johto-unification-war.md)

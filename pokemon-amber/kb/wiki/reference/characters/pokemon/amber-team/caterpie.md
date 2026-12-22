@@ -14,13 +14,14 @@ Amber leaves a separate bowl beneath the tree. Caterpie returns, eats, and accep
 
 ## Personality
 
-- Openly afraid and unwilling to initiate direct combat.
+- Openly afraid and unwilling to initiate direct combat, played with anime-expressive cowardice (Usopp-adjacent expressiveness without ever boasting or pretending to be strong).
 - Looks for cover and escape routes before confronting danger.
-- Freezes, shrinks, hides, or retreats rather than pretending to be strong.
+- Freezes, shrinks, hides, or retreats rather than putting on bravado.
 - Food-motivated enough to take calculated risks.
 - Proud of *String Shot*, the one technique it trusts.
 - Ashamed that fear and physical weakness left it behind its peers.
 - Honest about disliking battle once Amber understands its refusal.
+- **Contrast with Heracross:** Caterpie is genuinely cowardly and avoids direct fights; Amber's later [Heracross](../../../../planning/team-arcs/amber/heracross-brawler-identity.md) also starts physically weak yet stays eager and combative, never cowardly.
 
 Caterpie has no hidden power that makes its fear arbitrary. Its eventual courage consists of acting while afraid.
 
@@ -33,7 +34,8 @@ Its peers evolved into Metapod and then Butterfree. Caterpie remained beneath th
 ## Capabilities
 
 - ***String Shot:*** Caterpie's practiced technique. Its precision exceeds its confidence in battle.
-- ***Tackle:*** Physically possible, but feared and poorly suited to its small body.
+- ***Tackle:*** Physically possible, though feared and avoided out of shame and poor fit for its small body.
+- **No *Bug Bite*:** Caterpie starts knowing only *String Shot* and *Tackle* — explicitly not *Bug Bite*.
 
 ## Open Questions
 

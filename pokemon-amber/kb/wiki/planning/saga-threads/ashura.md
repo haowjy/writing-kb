@@ -19,7 +19,11 @@ crisis, carry across several arcs, which is why it is a saga thread.
   not a planned Amber expedition.
 - The Loyal Three are corrupted opponents. What corrupted them is open.
 - Darkrai is the current direction for what seals Ashura; Mew and Amber's trace
-  Mew DNA neither open nor seal it, so Amber is not a key to the kingdom.
+  Mew DNA neither open nor seal it, so Amber is not a key to the kingdom. For
+  now, Mega Darkrai was not originally evil, and its influence on Ashura's
+  politics amplifies people's existing desires rather than turning them evil;
+  see
+  [Darkrai and Cresselia](../../reference/world/phenomena/legendaries/darkrai-cresselia.md).
 - Tobias competes in Sinnoh's Standard Conference. Whether he is connected to
   Ashura is open.
 

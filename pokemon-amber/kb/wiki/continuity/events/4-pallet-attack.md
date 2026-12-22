@@ -10,3 +10,4 @@ Dr. Fuji assaults Delia Ketchum's home with Magmar to reclaim Amber, resulting i
 
 ## Aftermath
 - Hospital: Oak alive; Fuji arrested; Oak gives Ditto to Amber; Amber's legal status unresolved. ([Ch.17](https://github.com/haowjy/pokemon-amber/blob/main/story/ch17/chapter17.md))
+- In his `[ch17.5 draft]` report to Lance, Oak never mentions Ditto; he keeps it so he can give it to Amber without it being confiscated. See the [Arc 0 handoff](../../planning/arcs/00-perfect-family/handoff.md) for the reason and the planned hesitation beat.

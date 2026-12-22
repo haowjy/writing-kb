@@ -17,10 +17,12 @@ but neither contains nor represents it. Professor Rowan participates because
 he is the compact's relevant expert on Pokemon evolution.
 
 Mega Evolution is Project X's central joint investigation and best current
-lead. The work increasingly indicates that the bond between a Pokemon and its
-trainer may be causal rather than incidental. Project X is broader than Mega
-Evolution. It is also distinct from the experimental augmentation serum and
-from radio-wave forced-evolution research; see [Pokemon Augmentation Technologies](../world/technology/pokemon-augmentation.md).
+lead, carrying immense strategic weight (see
+[Power Scaling](../world/systems/pokemon/power-scaling.md)). The work increasingly
+indicates that the bond between a Pokemon and its trainer is causal rather than
+incidental. Project X is broader than Mega Evolution. It is also distinct from
+the experimental augmentation serum and from radio-wave forced-evolution
+research; see [Pokemon Augmentation Technologies](../world/technology/pokemon-augmentation.md).
 
 ## Oak's exclusion and Rowan's consultation
 
@@ -33,10 +35,12 @@ Mega Evolution investigation of the expertise its evidence requires.
 
 Rowan and Oak are longstanding, publicly known academic colleagues and friends.
 Rowan is the older, more senior scholar, so their regular correspondence is
-unremarkable. Rowan has let Oak learn that Project X exists and now consults him
-privately as the bond evidence grows stronger. Oak studies the bond side of the
-problem while Rowan studies the evolution side; Rowan can quietly carry Oak's
-ideas back into Project X without making Oak a member.
+unremarkable. Rowan has let Oak learn that Project X exists and begins
+consulting him privately around chapter 18 as the bond evidence grows stronger,
+starting Rowan's canonical four-year stay/work clock in Kanto before he returns
+to Sinnoh (see [Sinnoh](../../planning/arcs/12-sinnoh/overview.md)). Oak studies
+the bond side of the problem while Rowan studies the evolution side; Rowan can
+quietly carry Oak's ideas back into Project X without making Oak a member.
 
 The consultation remains compartmentalized. Rowan shares sanitized observations
 and questions, not the compact's full roster, sites, artifacts, military plans,

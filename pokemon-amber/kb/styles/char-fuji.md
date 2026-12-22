@@ -6,9 +6,12 @@ speaks.
 ## Core behavior
 
 Fuji tries to correct reality until it matches the family, status, or
-scientific success he believes he deserves. Family language, professional
-language, and commands can occupy the same exchange. The register he chooses
-shows what he is trying to control.
+scientific success he believes he deserves. His grievance is selfish rather
+than principled political ideology, even when it wears Kanto-nationalist
+resentment. Family language, professional language, and commands can occupy the
+same exchange, and his fixation on Amber can still catch him genuinely off
+guard during Rocket meetings when interrupted. The register he chooses shows
+what he is trying to control.
 
 ## Close-third narration
 
@@ -39,6 +42,12 @@ stops producing the expected response.
 
 - With Amber, Fuji uses family roles and corrective authority.
 - With peers and rivals, he reaches for credentials, hierarchy, and technical
-  superiority.
+  superiority; when pushed into bitterness, let him rant naturally rather than
+  reciting his own biography.
+- With Giovanni, deference sits underneath any professional pride — Giovanni is
+  unmistakably the boss.
 - With Pokemon, he frames creation as ownership and obedience.
 - With violence, procedural language can sit beside extreme harm.
+- **Post-Ch. 17.5 (drafting):** Once openly drinking again, Fuji's voice turns
+  volatile and abrasive (high-functioning drunk scientist energy), swinging
+  between sharp insight and reckless lashing out.

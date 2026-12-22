@@ -11,16 +11,15 @@ charging, wrestling, and melee identity as the only respectable way to fight.
 ## Arrival
 
 Amber captures Heracross by a conventional conscious battle capture in the
-voluntary, level-appropriate Grass Mystery Dungeon after Ch. 26--27. Heracross
+voluntary, level-appropriate Dungeon expedition around Ch. 28--29. Heracross
 charges Amber's group with complete confidence, is easily overpowered despite
 the species' extraordinary-strength reputation, gets up, and charges again.
 The deadpan mismatch is the introduction; exact battle and capture choreography
 remain open.
 
-Amber had released a newly caught Pidgey expecting to make room for a
-Grass-type Rock counter before Pewter. Heracross is the actual answer, not a
-separate Grass capture: it is Bug/Fighting, takes neutral Rock damage, and its
-Fighting offense is super-effective against Rock.
+The fourth active slot opened by Giovanni's Viridian badge goes straight to
+Heracross: it is Bug/Fighting, takes neutral Rock damage, and its Fighting
+offense is super-effective against Rock.
 
 ## Character Movement
 

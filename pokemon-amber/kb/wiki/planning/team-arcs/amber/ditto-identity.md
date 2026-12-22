@@ -15,7 +15,7 @@ Pallet already completed that. The journey does not automatically get a second i
 - Fuji trained it as a transformation weapon. Capabilities: [Ditto](../../../reference/characters/pokemon/amber-team/ditto.md).
 - It weakened the attack on Stephen, refused the finishing command, and later refused lethal orders involving Amber and Oak. [ch13] [ch15] [ch16]
 - The bond with Amber formed without ceremony. It chose her over Fuji. Oak gave it to her before the journey. [ch17]
-- Playfulness is Mew-nature. Amber gave it room; she did not teach it.
+- Playfulness is Mew-nature. Amber gave it room; she did not teach it. Alongside that Mew-nature playfulness, Ditto also carries "a bit of humanity" in how it bonds with and responds to Amber.
 - Amber was not present for Stephen's death. There is no timeskip plot of her blaming Ditto for it. If she ever gets those facts, that is a later scene.
 
 ## Journey state

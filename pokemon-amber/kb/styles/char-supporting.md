@@ -1,6 +1,7 @@
 # Supporting Characters: Dialogue Voices
 
-Load this file when Kayla, Mary, Stephen, Delia, or Ash speaks.
+Load this file when Kayla, Mary, Stephen, Delia, Ash, Gary, Lance, Giovanni,
+Blaine, or Pallet peers speak.
 
 ## Kayla
 
@@ -45,3 +46,41 @@ Ash speaks from the want occupying him right now. Excitement, unfairness, or
 frustration can replace the previous topic immediately.
 
 > "How come she gets the first one?" [ch14]
+
+## Gary
+
+Gary is competitive, loud about his Champion ambition, and visibly annoyed by
+Amber's easy place at his grandfather's lab. Keep his jabs boyish and pointed
+(calling Amber's travel dream lame; groaning through Oak's unfinished Mt. Silver
+story) rather than overly formal.
+
+## Lance
+
+In public and official exchanges, Lance is decisive, clipped, and commanding.
+Privately, administrative exhaustion shows through — grinding through call
+backlogs, falling asleep with his cape still fastened, muttering about workaholic officials,
+and trading dry, familiar lines with his Dragonite. His distrust of Kanto
+surfaces sharply on political cues (`"Kantoan scientist"`), while any private
+impulse toward personal revenge gets cut off before he finishes the thought.
+
+## Giovanni
+
+Giovanni speaks sparingly and listens harder than anyone in the room. Let other
+people talk themselves into his hand while he reads them. Restraint carries his
+menace — checking Blaine with a single calm hand, accepting the real limits of
+what he knows, and refusing to get pulled into artificial philosophical debates
+(such as love versus loyalty) when a practical decision settles the scene.
+
+## Blaine
+
+Blaine drops the kindly-elder act whenever his pride or property is touched.
+His anger is possessive and openly cruel (`"That Magmar was mine"`, `"And you
+wasted him on a stupid tantrum"`, `"I won't make this quick"` [ch17.5]), stopping
+only when Giovanni steps in.
+
+## Fourteen-Year-Old Peers
+
+Keep teenage classmates and contemporary trainers sounding like real
+fourteen-year-olds: direct, occasionally impulsive, teasing, and specific to
+what they want right now — avoiding stiff formal phrasing, adult exposition, or
+staged Q&A exchanges.

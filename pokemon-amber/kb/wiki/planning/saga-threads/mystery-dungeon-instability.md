@@ -10,6 +10,13 @@ mechanics.
 
 ## Evidence and Disclosure
 
+The crisis is already public at `[ch17.5 draft]`: Dungeons in crop fields and
+rationing-driven crime are the immediate catalyst behind the Sinnoh Accords
+and the [International
+Police](../../reference/organizations/international-police.md); see [Mystery
+Dungeons](../../reference/world/phenomena/mystery-dungeons.md) for the
+story-present baseline.
+
 Field reports, research, and recurring disasters establish the pattern before
 anyone can prove Rocket's contribution. Rocket later develops stronger internal
 evidence and Giovanni continues anyway. Readers should infer this before

@@ -15,7 +15,10 @@ Load this file when deciding what emotional experience a chapter should create.
 ## Reader effect
 
 Pokemon adventure, domestic warmth, absurdity, fear, and grief can share the
-same story. Make the reader care through what characters notice, want, choose,
+same story. Alongside real hardships and consequences, keep room for fun wish
+fulfillment — Amber starts slightly advantaged through meta-knowledge and Ditto,
+and slower cute or playful mini-arcs can breathe; the story does not always
+have to move fast. Make the reader care through what characters notice, want, choose,
 and cannot yet settle. An element can earn attention through pleasure,
 curiosity, wonder, or character as well as immediate utility.
 
@@ -98,3 +101,37 @@ scene already made clear.
 Relationships accumulate through repeated choices under changing circumstances.
 Trust may be visible in care, repair, confidence, boundaries, or the way a
 character stays. Let the pattern across scenes carry the larger meaning.
+
+## POV, Framing, and Dialogue Craft
+
+- **POV voice boundaries:** Zero gamer or franchise-meta language in non-Amber
+  POVs.
+- **Visual before name:** Introduce unfamiliar characters through appearance
+  and behavior before naming them; never use a stranger's name before the POV
+  character learns it; leave disposable minor characters unnamed.
+- **Off-screen causality stays off-page:** Render only what the POV can witness
+  or reasonably infer, without narrator briefings on off-stage logistics.
+- **Anime-cinematic framing and etiquette:** Use lighting, silhouettes, visual
+  reveals, and grounded versions of classic anime tropes. Respect physical media
+  accuracy — name what a scene actually displays rather than a generic
+  stand-in (the ch17.5 briefing shows grainy photographs [ch17.5]) — and the
+  League's Japanese formal etiquette: bows rather than handshakes in formal
+  interregional settings [ch17.5].
+- **Natural spoken dialogue:** Keep speech organic rather than reciting
+  biographies, slide headings, premature treaty names, financing-system
+  exposition for the reader's benefit, or artificial philosophical debates.
+- **Earn live scenes:** Cut empty cameos and gratuitous lore name-drops
+  (`"Bill's video phone"`) that serve no story purpose.
+- **Extreme villains (for now):** Usually hold a justifying belief that makes
+  internal sense to them rather than acting evil for its own sake.
+
+## Prose Hygiene and Revision Limits
+
+- **No `"not X, it's Y"` pairing clauses:** Say what you mean directly instead
+  of leaning on negated contrasts.
+- **De-slop never means maximum compression:** Cut duplicate explanations,
+  stacked similes, nonsensical props (`pressed Bellsprout leaf`, `Pokeball
+  latch`), forced jokes on sincere beats, opaque quips, and unnecessary negative
+  qualifiers. Keep connective flow, atmosphere, buildup, impact, pauses, earned
+  physical reactions, and lore-grounded motion. Never write to an artificial
+  word-count target.

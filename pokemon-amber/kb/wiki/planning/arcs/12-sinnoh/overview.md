@@ -14,6 +14,12 @@ Sinnoh tests the experience Amber earned in the interval against an ordinary pub
 - Tobias is a Standard entrant. Do not label him an ACE competitor.
 - Amber's final placement and whether she wins the Standard Conference are open. Do not turn Tobias into an automatic final boss or a foregone Amber victory.
 
+## Story-Present Baseline (`[ch17.5 draft]` / `[ch18]`)
+
+- **League leadership:** **Palmer** is Sinnoh's reigning Champion at `[ch17.5 draft]` and **Cynthia** its newest Elite Four member; see [Champion System](../../../reference/world/society/government/champion-system.md).
+- **Rowan's four-year clock:** Rowan's covert [Project X](../../../reference/organizations/project-x.md) consultation with Oak begins around chapter 18; his four years in Kanto run out as the Sinnoh arc opens.
+- **Disturbances baseline:** Ancient golems (Regis) are emerging near newly exposed ruins in Sinnoh (alongside Hoenn), **not** at Snowpoint Temple --- Regigigas's location is elsewhere and unknown. There are **no spatial anomalies** and **no active evil-team crisis** in Sinnoh yet; spatial distortions wait for Cyrus's later meddling.
+
 ## Team Galactic
 
 Team Galactic is in an early/preparatory hidden phase. Amber repeatedly interferes with operations as she encounters them. The exact operation sequence, how visible Cyrus is, and whether the arc ends in dismantlement are open.

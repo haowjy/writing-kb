@@ -6,6 +6,8 @@ This page tracks Amber's confirmed roster and candidate pool, organized by regio
 
 **Not every Pokemon should mirror Amber.** The team should feel like a group of beings with their own problems and histories who end up around Amber because she is the kind of person they can stay with.
 
+**Keep the permanent roster limited (for now):** Rather than inflating Amber's core team into a huge roster, keep permanent additions limited so every permanent Pokemon has an extremely strong story (occasional B-team/specialist backups can rotate in without needing the same life-or-death throughline).
+
 ## Mature-Roster Direction
 
 The working mature emotional core is **Ditto, Ursaring, Flygon, Vee, Gardevoir, and Ceruledge**. This is a direction under active planning, not a locked final six or an assertion that all six are continuously carried. Butterfree and Heracross are meaningful rotations; Heracross's Mega-Stone search belongs to the Alonso/Mystery Dungeon adventurer interval. Amber's ownership is intentionally broader than her active carry limit: she commonly reserves one carried slot for a possible capture and uses Caterpie/Butterfree as capture support.
@@ -41,7 +43,7 @@ Within each region, Pokemon are organized by depth of narrative bond:
 
 - **[Caterpie → Butterfree](../../reference/characters/pokemon/amber-team/caterpie.md)** *(second Pokemon; first wild capture; early active team, later rotates to Oak's ranch)* — Precise silk and eventual Compound Eyes/powder capture support. Arc: [cowardice and courage](../team-arcs/amber/caterpie-courage.md).
 
-- **Pidgey running thread** *(Ch. 19--27; endpoint open)* — Pidgey/Pidgeot carries generic early-franchise nostalgia for Amber, not favorite status. The individual Amber chases in Ch. 19 faints before capture. A different Pidgey attacks Caterpie twice in Ch. 20; Caterpie's *String Shot* contributes to its conscious capture, but it faints against Rocket Pokemon in Ch. 21 and later recovers off-page, breaks the thin new connection, and flies away. After her first badge opens a fourth active slot, Amber catches another Pidgey through ordinary conscious battle capture in Ch. 26. Ch. 27 makes the limit costly: she releases that new, shallowly bonded Pidgey to open a prospective Grass-type Rock-counter slot before Pewter. The subsequent Dungeon gives her Heracross, not a separate Grass Pokemon. The release hurts; it is neither a claim of equal bond with Caterpie/Teddiursa nor proof Pidgey is a favorite. Whether Amber later keeps or evolves a Pidgey remains open.
+- **Pidgey running thread** *(Ch. 19--23; endpoint open)* — Pidgey/Pidgeot carries generic early-franchise nostalgia for Amber, not favorite status. The individual Amber chases in Ch. 19 faints before capture. A different Pidgey attacks Caterpie twice in Ch. 20; Caterpie's *String Shot* contributes to its conscious capture, but it faints against Rocket Pokemon on Route 2 in Ch. 23, recovers off-page, and --- its thin, fainting-broken ball connection never restored --- flies away. An earlier planning beat had Amber catch and release a replacement Pidgey after Viridian to open a slot; the story plans deleted it (do not restore it merely to manufacture an open slot), and the Heracross Dungeon takes the fourth slot instead. Whether Amber later keeps or evolves a Pidgey remains open.
 
 - **Heracross** *(captured in the voluntary, level-appropriate Grass Mystery Dungeon after Ch. 26--27)* — Amber's intended Pewter Rock counter, though it is Bug/Fighting rather than Grass: incoming Rock damage is neutral and Fighting offense is super-effective against Rock. It repeatedly tries to charge, wrestle, and fight at close range despite being physically weak for its species, but has a genuine talent for precise physical long-range repeated-hit attacks. Arc: [brawler identity and ranged precision](../team-arcs/amber/heracross-brawler-identity.md).
 
@@ -60,6 +62,7 @@ Within each region, Pokemon are organized by depth of narrative bond:
 - **Wooper → Quagsire** — Water/Ground; only weakness is Grass. Unaware ignores opponent's stat boosts — deceptively annoying physical wall. Nobody respects the derpy water dog. Same blindside energy as Azumarill.
 
 - **Mareep → Ampharos** — Story TBD. Likely ranch-first, rotating in when needed. Mega Ampharos (Dragon typing) possible late-arc prestige payoff. Aesthetic appeal; Amber likes it.
+- **Clefairy → Clefable** *(for now; Mt. Moon)* — B-team specialist rather than a regular battler, kept as a dedicated weapon against Dragon types.
 
 
 ### Candidate (Indigo)
@@ -81,7 +84,7 @@ Within each region, Pokemon are organized by depth of narrative bond:
 
 ### Primary
 
-- **Kirlia → Gardevoir** *(acquired early Hoenn)* — Amber's psychic slot and a member of the working mature emotional core. Whether Gardevoir has any role in Ashura's seal is open; see [Ashura](../saga-threads/ashura.md).
+- **Ralts → Kirlia → Gardevoir** *(for now: acquired in Hoenn as a Ralts, evolving to Gardevoir around the end of Hoenn)* — Amber's psychic slot and a member of the working mature emotional core. Whether Gardevoir has any role in Ashura's seal is open; see [Ashura](../saga-threads/ashura.md).
 
 ### Secondary (approaching Primary)
 
@@ -130,7 +133,7 @@ Within each region, Pokemon are organized by depth of narrative bond:
 
 ### Primary
 
-- **Magikarp → Gyarados** *(Alola; distinct from the early Kanto Magikarp)* — The strongest current direction for Alola is a new Magikarp that starts following Amber or the free-sailor ship. It should feel unusually willful, uncanny, or faintly sentient: surviving too much, understanding too much, and repeatedly throwing itself into danger around Amber. Possible explanations include Ultra Wormhole residue, strange currents, Tapu influence, or ambient Ultra energy, but the arc should not over-explain it early. The payoff is a **frightening** Gyarados, not an easy power reward. This line matters because it pays off Amber's Chapter 1 fear of Gyarados and reframes the old game-logic fantasy as real responsibility toward a living creature.
+- **Magikarp → Gyarados** *(Alola; distinct from the early Kanto Magikarp)* — The strongest current direction for Alola is a new Magikarp that starts following Amber or the free-sailor ship. It should feel unusually willful, uncanny, or faintly sentient: surviving too much, understanding too much, and repeatedly throwing itself into danger around Amber. Possible explanations include Ultra Wormhole residue, strange currents, Tapu influence, or ambient Ultra energy, but the arc should not over-explain it early. The payoff is a **frightening** Gyarados, not an easy power reward, reframing Amber's old game-logic fantasy into real responsibility toward a living creature.
 
 ### Direction Notes
 
@@ -217,6 +220,9 @@ Migration logistics: registration scan, health stamp, insurance proof, visa tier
 - Off‑route or rare species require narrative cost.
 - Stones/special gear are mid‑term "quests," not freebies.
 - Avoid corporate magnets (Eevee, Porygon) until you want "celebrity target" problems. (Pseudo-legendaries are fair game — ceiling already broken by Charcadet.)
+- **Excluded species:**
+  - **Poliwag** is ruled out as an early catch for Amber because Ash's Poliwag was just killed in [ch13].
+  - **Primeape / Annihilape** is ruled out for Amber (redirected to Kyle) because Amber does not fit handling that kind of rage-driven Pokemon.
 
 ---
 

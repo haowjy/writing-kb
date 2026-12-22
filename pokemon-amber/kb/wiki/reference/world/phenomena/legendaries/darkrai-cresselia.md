@@ -72,8 +72,12 @@ Thematic and structural precedent this provides:
 ## Saga Application
 
 Darkrai, not Hoopa or Mew, remains the current direction for Ashura's dimensional
-sealing; Amber's Mew DNA is not an access key. The precise Mega Darkrai
-mechanism and relationship to the barrier remain provisional.
+sealing; Amber's Mew DNA is not an access key. For now, Mega Darkrai was not
+originally evil: 3,000 years ago it tried to shield the kingdom from AZ's
+ultimate weapon, got caught in the blast, and locked itself away to protect the
+kingdom. Its political corruption inside Ashura does not cartoonishly turn
+people evil; for now, it amplifies people's existing desires. The precise Mega
+Darkrai mechanism and relationship to the barrier remain provisional.
 
 How Mega Darkrai, Cresselia and Gardevoir figure in Ashura's succession is
 open; see [Ashura](../../../../planning/saga-threads/ashura.md).

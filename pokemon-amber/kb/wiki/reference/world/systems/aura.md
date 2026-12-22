@@ -42,15 +42,15 @@ Can be developed once you know it exists. Most trainers never learn it exists, s
 
 The Aura Guardian tradition has the most developed training framework. Outside that tradition, knowledge is fragmentary --- passed between champions informally, or self-discovered.
 
-Mega Evolution may be related. The bond requirement for Mega Evolution could be the same underlying capacity operating in a specific context. This is not confirmed.
+Under the surface (author-level iceberg truth, never stated directly in prose), trainer--Pokemon relationships are symbiotic and cultivation-like: the stronger the bond, the faster both the Pokemon and the trainer grow stronger (building trainer physical durability and raising Pokemon potential). That symbiotic cultivation bond culminates in **Mega Evolution**. Because Pokemon are not ordinary animals, bond research treats them beyond plain animal-behavior analogies.
 
 ### Professor Oak's Research
 
-Oak became a Pokemon researcher specifically to understand this system. As a former Champion, he knows from personal experience that it exists. He doesn't know the mechanism --- that's what the bond research is for.
+Oak became a Pokemon researcher specifically to understand this system. As a former Champion, he knows from personal experience that it exists and carries real former-Champion aura and physical durability himself --- during the Pallet attack he instinctively covered himself in aura to survive half-Magmar's Overheat [ch16], which is why he recovers quickly and Lance treats him as sturdy [ch17.5 draft]. Show that durability through survival and recovery rather than explaining aura on the page.
 
-His academic work is publicly framed as Pokemon bond studies. Privately, it's an attempt to understand what he witnessed at the top level and felt at the edge of himself --- and never fully developed.
+His academic work is publicly framed as Pokemon bond studies (observing how Pokemon and children interact, among other subjects). Privately, it tries to uncover the mechanism behind what he witnessed and used at the top level.
 
-He cannot teach it. He can only point toward it.
+He cannot teach it directly. He can only point toward it.
 
 See: [Professor Samuel Oak](../../characters/humans/professor-oak.md)
 
@@ -74,7 +74,6 @@ She doesn't know it's unusual. She's normalized it. Nobody identifies it for her
 - The full ceiling of Amber's development
 - The precise mechanism of any manifestation
 - Whether there's a unified system underlying all types or several unrelated phenomena that happen to look similar
-- The full relationship to Mega Evolution
 
 ### Canon Divergence
 

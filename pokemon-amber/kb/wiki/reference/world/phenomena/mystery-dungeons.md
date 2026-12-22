@@ -24,6 +24,13 @@ looping geography. The exact effects are not yet fixed. Apparent spread may be
 literal expansion, destabilization of known sites, discovery of unknown sites,
 or some combination.
 
+By `[ch17.5 draft]`, Mystery Dungeons are appearing suddenly inside crop fields
+and encroaching closer to cities, disrupting harvests and trade routes. That
+disruption drives falling food production, rising prices, food rationing across
+several regions, famine warnings, and a surge in ordinary crime as desperate
+people steal necessities to survive --- the immediate pressure behind the Sinnoh
+Accords and [International Police](../../organizations/international-police.md).
+
 To "defeat" a Dungeon means containing an outbreak: rescue victims, remove
 aggravating factors, and force distortions or Pokemon back from inhabited
 terrain. Whether a Dungeon can be permanently destroyed is unknown.

@@ -15,7 +15,9 @@ The Big 4 cluster:
 
 See [Quarterly Conference System (Big 4 Rotation)](../reference/world/systems/trainers/conference-system.md) for how these regions coordinate competitive scheduling.
 
-## Not Yet Accessible (Story Start)
+## Not Yet Accessible via Regular Routes (Story Start)
+
+These regions lack established safe public travel and League routes at story start, though determined individuals or small groups (such as Unovan Pokemon-liberation fanatics `[ch17.5 draft]`, or adventurers like Alonso from Paldea) can still cross at high cost and risk:
 
 - **Unova** --- Western region, geographically distant
 - **Kalos** --- different continent?
@@ -25,8 +27,11 @@ See [Quarterly Conference System (Big 4 Rotation)](../reference/world/systems/tr
 
 ## Why Routes Need Clearing
 
+- Regions stay relatively split up with sparse interregional politics and little known about distant regions --- this world is genuinely wild and dangerous, not modern Earth
+- Vast unexplored or too-dangerous areas hold **Legendaries nobody wants to poke**
 - Wild Pokemon are dangerous (Mt. Silver incident historical lesson)
 - Off-route wilderness is deadly without preparation
+- Long-distance travel is not impossible, but normal interregional supply lines were long not worth establishing --- a calculus rapidly changing thanks to technologies like **Repel**
 - Safe paths require constant maintenance (Rangers patrol)
 - New routes = years of exploration + clearing + infrastructure building
 - This is why ACE-rank exists: elite trainers who CAN handle unmapped wilderness

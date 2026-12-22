@@ -8,7 +8,7 @@ Current planning direction for the brief mundane-world displacement that hands A
 - **Trigger family:** The current preferred family is **Kalos-side Mega Dimension fallout** or another closely related late-saga dimensional rupture. Exact mechanics remain open.
 - **Destination:** Amber is displaced into the **actual mundane real world**, not an alternate Earth where Pokemon exist as reduced pets or hidden fauna.
 - **Identity:** She remains physically **Amber**, not "reverted" into her pre-isekai self.
-- **World condition:** No Pokemon exist there except as media, games, and franchise material.
+- **World condition:** No Pokemon exist there except as media, games, and franchise material. For now, significant time has also passed on Earth, and Amber sees the aftermath of her own pre-isekai death before returning to the Pokemon world.
 - **Duration:** Brief. Exact length remains flexible, but this is not a new long-form premise.
 - **Narrative function:** This is an emotional wound, identity test, and recontextualization of home. It is not the story changing genres permanently.
 - **Extraction:** Aether / Lusamine pull Amber back out through Ultra Wormhole technology, which becomes the bridge into Alola / Ultra Space material.

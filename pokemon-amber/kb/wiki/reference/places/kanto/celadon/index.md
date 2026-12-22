@@ -101,6 +101,10 @@ Five floors; a vitamin alcove sells Celadon Gym's HP UP at ₽9,800 [ch9].
 
 Major commercial center, one of the largest department stores in Kanto. Known for wide variety of items, TMs, and Pokemon supplies.
 
+### Game Corner
+
+Team Rocket's gambling front and hidden-facility cover in Celadon ([ch6], [ch9]). Named **Game Corner** with no district suffix (see [Vocabulary](../../../../vocab.md)). Its visual and atmospheric reference is **Las Vegas** --- neon lights, artificial twilight, and casino-floor sensory excess.
+
 ## Economy & Commerce
 
 ### Commercial Focus

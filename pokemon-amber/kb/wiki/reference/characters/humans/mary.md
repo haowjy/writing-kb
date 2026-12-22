@@ -51,7 +51,7 @@ Brings Amber in for questioning about the theft. The security footage cannot ide
 Erika sends Amber with Mary because Amber saw the culprit's face. Mary first tries to return Amber, then permits her into the Game Corner only if Amber holds her hand. Merchant interviews lead them to the unnamed culprit; Amber recognizes her in a back-alley shop while still holding Mary's hand. When the girl flees, Mary lets go and says "Stay here," but Amber follows with Ditto's occupied Pokeball. Bellsprout captures the girl, and Mary kneels beside her to ask where the Oddish is.
 
 ### Ch10 — Resolution
-Brings Kaede to verify her story. Returns with Erika for medical help. Assists with Hiro's treatment. Quietly approves Erika's decision to provide free care.
+Brings Kaede to verify her story. Returns with Erika for medical help. Assists with Hiro's treatment and quietly approves Erika's decision to provide free care. Resolving the Oddish case does not lift Mary's suspension immediately — reinstatement still awaits formal board review.
 
 
 ### Post-Celadon arc

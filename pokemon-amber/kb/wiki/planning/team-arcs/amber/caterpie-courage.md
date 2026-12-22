@@ -21,7 +21,7 @@ See [Caterpie's character reference](../../../reference/characters/pokemon/amber
 
 Chapter 20 shows Caterpie's silk-based survival, shame at being left behind, refusal to spar, and first attempt to swing between branches. Caterpie misses its second attachment and crashes. Amber runs over, confirms it is unhurt, and laughs; Caterpie chuckles with her. The failure becomes shared play instead of another humiliation.
 
-Their noise attracts a predatory Pidgey. Ditto intercepts as Pidgey, then changes into Caterpie to restrain the fleeing attacker with *String Shot*. Caterpie sees its own form used effectively without being forced to fight. Pidgey breaks out of Amber's capture attempt, sheds the external restraint through dematerialization, and escapes.
+Their noise attracts a predatory Pidgey (a different individual from Chapter 19's unconscious Pidgey). Ditto intercepts as Pidgey, then changes into Caterpie to restrain the fleeing attacker with *String Shot*. Caterpie sees its own form used effectively without being forced to fight. Pidgey breaks out of Amber's first capture attempt, sheds the external restraint through dematerialization, and escapes. Later in Chapter 20, the same Pidgey attacks a second time, and Caterpie's *String Shot* helps Amber catch it while it is still conscious at the end of the chapter.
 
 The chapter opens the possibility of training without resolving the fear. Scene execution belongs in the [Chapter 20 plan](https://github.com/haowjy/pokemon-amber/blob/main/story/ch20/plan.md).
 

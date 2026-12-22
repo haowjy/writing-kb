@@ -25,13 +25,15 @@ Giovanni's opening political aim is Kanto self-government. Years of Viridian mod
 
 Rocket crime, fronts, donors, contractors, and corrupt procurement seed this work; legitimate taxes, trade, and manufacturing later sustain much of it. Support comes from separatists, peaceful independence supporters who do not know Rocket's full role, modernization allies, anti-clan or anti-corruption reformers, careerists, honest beneficiaries, and unaware bureaucrats. Some Indigo loyalists remain.
 
-Giovanni seeks the unified Indigo Champion/Protector title because he believes its martial and popular legitimacy could support Kanto self-government. Its legal leverage remains open. Existing Ch. 18 planning foreshadows Oak and Lance researching Mega Evolution; whether Lance uses it in this challenge is open.
+Giovanni seeks the unified Indigo Champion/Protector title because he believes its martial and popular legitimacy could support Kanto self-government. Its legal leverage remains open. Oak is excluded from [Project X](../../reference/organizations/project-x.md) and instead secretly consults Professor Rowan on the bond side of Mega Evolution (see Project X); whether Lance uses Mega Evolution in a future challenge is open. For now, Giovanni's political ascent takes place after Amber leaves Kanto, while she is abroad and unaware of domestic Kanto politics; her primary focus after 4Ever stays on recovering Charcadet (see [Charcadet and Ceruledge](charcadet-ceruledge.md)).
+
+Giovanni acts as his own propaganda arm (modeled on Napoleon), writing and reviewing propaganda personally. For now, his later downfall stems from trusting no one else --- constantly overworking himself running propaganda and throwing himself directly into war battles.
 
 The challenge outcome, title leverage, a later Kanto Champion office, Lance's Mega use, Mewtwo #2's participation or first public deployment, and the secession or war trigger remain deliberately open. Do not treat any previously drafted outcome as active direction.
 
 ## The Clone Partner
 
-Mewtwo #2 is a genuine loyal partner and true believer raised in Giovanni's clone family, not a mind-controlled weapon. Its strategic role remains open. Fuji's original bargain was broad scientific autonomy in return for useful Rocket/Kanto capability, not a commission to resurrect Amber; see [Dr. Fuji](../../reference/characters/humans/dr-fuji.md).
+Instead of wiping Mewtwo's memories, Giovanni recognizes the power of human connection and weaponizes family and belonging like propaganda: Mewtwo #2 is raised as a genuine loyal partner and true believer inside Giovanni's clone household (see [The Mewtwo Thread](mewtwo-ambertwo.md) for the household). Its strategic role remains open. Fuji's original bargain was broad scientific autonomy in return for useful Rocket/Kanto capability, not a commission to resurrect Amber; see [Dr. Fuji](../../reference/characters/humans/dr-fuji.md).
 
 ## Ecological Disregard
 
@@ -52,13 +54,16 @@ be their only modern cause.
 
 ## Main-World War and Defeat
 
-Giovanni eventually seeks global Kanto hegemony: not necessarily direct rule everywhere, but a Kanto-centered sphere of influence through dependent governments, League and institutional dominance, economic and technical dependence, and control of strategic systems.
+Giovanni eventually seeks global Kanto hegemony: not necessarily direct rule everywhere, but a Kanto-centered sphere of influence through dependent governments, League and institutional dominance, economic and technical dependence, and control of strategic systems. Because Mega Evolution puts nuke-equivalent power in individual hands (see [Power Scaling](../../reference/world/systems/pokemon/power-scaling.md)), Giovanni's conquest attempt becomes the first global war of the Mega era, pitting Giovanni and his allies against the rest of the world (connecting into [Alonso's](../../reference/characters/humans/alonso-quijano.md) endgame thread).
 
 The core irony is a legitimate anticolonial grievance becoming a new imperial order. Kanto's desire for self-government is not the villainy. Giovanni becomes the antagonist by turning Kanto's interests into the interests of his regime and personal control, denying other peoples meaningful autonomy, and treating independent power as a security threat.
 
 Whether he envisions this from the beginning or develops it gradually remains
-open, as does Kanto's eventual response. Amber helps connect the opposition;
-she does not command every front.
+open, as does Kanto's eventual response. People Amber befriends across Kanto do
+not automatically oppose Giovanni: her own circle splits across war lines (for
+now, [Kyle](../../reference/characters/humans/kyle-kong.md) would likely defend
+his homeland of Kanto). Amber helps connect the opposition; she does not command
+every front.
 
 The exact challenge, secession, and war sequence remains open, but its outcome
 does not: Giovanni loses the main-world war and escapes through an Ultra

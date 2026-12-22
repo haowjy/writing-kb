@@ -25,9 +25,12 @@ An episode is a named cluster of chapters.
 
 Amber leaves Pallet at fourteen after ordinary middle-school graduation, with
 Oak's blessing, a trainer license and Ditto. Oak prepared her, but this is not
-an early-departure exception. She goes to see the world of Pokemon: the same
-childhood dream she had before the timeskip, and the same curiosity that got
-her into trouble.
+an early-departure exception. She goes to see the world of Pokemon: expecting
+the grand, happy-go-lucky Pokemon adventure she always dreamed of, and hoping
+she can finally put the Arc 0 arrival horror behind her (which ironically will
+not leave her alone). She frames it as her **"first official"** Pokemon
+adventure because her Celadon escapade was already an unofficial prior
+adventure.
 
 She is equipped but untested. Game knowledge is not wilderness experience, and
 the early journey shows the gap between knowing type matchups and knowing how
@@ -35,7 +38,7 @@ to camp, navigate and read wild Pokemon. It is not desperate survival: Oak's
 support means she is properly resourced, working-class-plus rather than
 wealthy.
 
-Her plan is the normal circuit: eight badges and Conference qualification.
+Her plan is the normal journey: eight badges and Conference qualification.
 Incidents keep pulling her off it, and the gap between the plan and what keeps
 happening is where episodes come from. Amber is not a chosen one. She gets
 pulled in because she is good with Pokemon, Pokemon with problems trust her,
@@ -43,18 +46,24 @@ and she cannot walk away from one in trouble.
 
 ## Pallet cohort
 
-Oak sponsors three graduates of Amber's class: Amber, Reid and Nora, all
-fourteen. Ash and Gary are thirteen, a school year behind. The three Pokeballs
-on Oak's pedestal (Cyndaquil, Eevee, Electrike) are for this year's graduates;
-Amber declines one and keeps Ditto [ch18 draft]. Which graduate takes which starter
-is open.
+Oak typically sponsors three graduates each year, each taking one of three
+starters; Amber's year is an exception where he sponsors four because Amber
+already has Ditto and declines a starter [ch18 draft]. Amber, Reid and Nora are
+fourteen; Ash and Gary are thirteen, a school year behind. The three Pokeballs
+on Oak's pedestal are Cyndaquil, Eevee and Electrike [ch18 draft], two of them
+new to Kanto (see
+[Pallet Town](../../../reference/places/kanto/pallet-town.md)). Which graduate
+takes which starter is open.
 
 Amber is a loner at school, so Reid and Nora are off the page in chapter 18.
 For now they wait for a later episode that uses them; the author is trying an
 introduction where Amber doesn't remember who they are. Their current roles:
-Reid is a fiery, competitive conventional rival; Nora is an analytical,
-precise foil, not a promised battle rival. Most familiar tournament opponents
-should be people Amber meets on the road rather than Pallet classmates.
+Reid has fiery red hair and a fiery, competitive conventional-rival personality
+(for now a Fire-type trainer; do **not** code him as canon Red, since Ash
+already occupies the Red-adjacent Pallet slot); Nora is an obsessively
+analytical, precise glasses-pushing foil, not a promised battle rival. Most
+familiar tournament opponents should be people Amber meets on the road rather
+than Pallet classmates.
 
 ## Travelling group
 
@@ -68,7 +77,19 @@ he leaves for his next adventure; Amber and Kyle continue as a duo. Prince
 Alexander travels a separate route and meets them as a mysterious rival.
 
 Local companions should usually keep one local function and maybe one focal
-Pokemon rather than growing a permanent cast.
+Pokemon rather than growing a permanent cast. For now, Kanto Year 1 also
+deliberately introduces important Kanto figures who later sit on different sides
+of the coming war rather than forming one uniform anti-Giovanni coalition, and
+cross-region canon characters can show up in Kanto: **Paul** is too young for
+Kanto Year 1, while **Reggie** (Paul's older brother) is a planned Kanto
+encounter for now.
+
+For now, a decompression comedy beat (exact chapter open) shows licensing and
+proportionate Ranger enforcement in action: a rich Youngster and three friends
+pool their one-Pokemon-per-unlicensed-kid allowances so the leader fights with
+multiple Pokemon, until a Ranger pulls up mid-battle, the rich kid forfeits
+early (`"I lost my 1 pokemon..."`), Amber's license checks out, and the Ranger
+scolds the kids for pooling Pokemon.
 
 ## Amber's Pokemon this year
 
@@ -144,15 +165,17 @@ the Dojo would lose its position at once. See
 Kyle gets lost constantly, for comedy and as a way to split and rejoin the
 group.
 
-## Team Rocket
+## Team Rocket and Antagonists
 
-An escalating background threat, not the year's engine. The Route 1 and
-Route 2 reports (Mew's interest, a compromised cave operation, escaped
-witnesses, a foreign adventurer, two Charcadet, Ursaring extracted) sit in
-Rocket files. The grunts embarrassed by a fourteen-year-old hold a low-level
-grudge. Organizational pursuit comes much later, when old records trace back
-to the youngest Hoenn Conference winner. Use Butch and Cassidy or other agents,
-not a Jessie-and-James comedy duo.
+An escalating background threat, not the year's engine. For now, rotate through
+varied antagonist types across episodes (small-time Rocket squads, poachers,
+opposing adventurers) rather than repeating the same individual low-level
+villains. The Route 1 and Route 2 reports (Mew's interest, a compromised cave
+operation, escaped witnesses, a foreign adventurer, two Charcadet, Ursaring
+extracted) sit in Rocket files. The grunts embarrassed by a fourteen-year-old
+hold a low-level grudge. Organizational pursuit comes much later, when old
+records trace back to the youngest Hoenn Conference winner. Use Butch and
+Cassidy or other agents, not a Jessie-and-James comedy duo.
 
 ## Cross-Refs
 

@@ -44,7 +44,7 @@ That is stronger than a generic rescue. Charcadet does not choose Amber because 
 
 ## 4Ever Theft
 
-4Ever should keep the emotional structure that Amber walks out having found one thing and lost another. Charcadet's theft radicalizes Amber because metagame knowledge did not protect the Pokemon that believed in her future.
+4Ever should keep the emotional structure that Amber walks out having found one thing and lost another. Through Kanto, Amber mostly wants to travel across regions and experience the Pokemon world for herself; the moment Team Rocket steals Charcadet, her driving goal transforms into **recovering Charcadet**. Charcadet's theft radicalizes Amber because metagame knowledge did not protect the Pokemon that believed in her future. For now, finding Charcadet remains her primary focus while she is abroad --- ahead of targeting Giovanni directly, even though she holds a personal grudge knowing he leads Team Rocket.
 
 ## Ceruledge
 

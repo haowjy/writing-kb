@@ -141,7 +141,7 @@ He enters Kanto legally with three registered Pokemon — his full active party 
 ### Kanto Additions
 
 - **Growlithe** — caught in Kanto after the younger Charcadet chooses Amber and frees a slot. Tracker, guardian, and rescue partner rather than a second duelist.
-- **Dratini** — provisional. After Alonso's second Kanto badge raises his active limit to four (see [licensing](../../world/systems/trainers/licensing.md)), he may catch Dratini through a substantial later expedition or Mystery Dungeon. The exact encounter remains open.
+- **Dratini** — provisional. After Alonso's first Kanto badge raises his active limit to four (see [licensing](../../world/systems/trainers/licensing.md)), he may catch Dratini through a substantial later expedition or Mystery Dungeon. The exact encounter remains open.
 
 ### Peak Team (Endgame Return)
 
@@ -206,7 +206,7 @@ See [Celadon City](../../world/systems/trainers/index.md) for the trainer system
 
 ### Future (Endgame)
 - Returns at peak trainer level — equal, not mentor
-- Fights alongside Amber against the saga's final threats (Team Rocket dismantling, legendary crises)
+- Fights alongside Amber against the saga's final threats, including the giant world war between Giovanni's coalition and the rest of the world, Team Rocket dismantling, and legendary crises
 - Likely natural fit for the kingdom raid (Visit 2) / other impossible-place raids before the true endgame alliance fully forms
 - The Charcadet connection hangs between them — Alonso let go, Amber lost; both carry that
 

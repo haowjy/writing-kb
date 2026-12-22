@@ -11,6 +11,7 @@ between settlements safe.
 Rangers:
 
 - patrol routes, post closures and warnings, and clear hazards;
+- maintain route ecology: routes are laid out to avoid wild Pokemon nests, and Rangers alongside ordinary trainers patrol them to prevent wild population buildup (making wild Pokemon relatively scarce on maintained routes, while leaving any Pokemon encountered on a route fair game for licensed capture);
 - conduct wilderness search and rescue and disaster response;
 - manage dangerous wild Pokemon, habitats, protected zones, and poaching risk;
 - maintain stations, communications, and emergency equipment;
@@ -30,8 +31,10 @@ Trainers serve military and championship roles.
 Rangers function as route wardens as well as emergency responders. They issue
 warnings, scoldings, civil fines, closures, or a request to leave when the
 circumstances warrant; minor child and paperwork violations are not a pretext
-for a brutal response. Routine enforcement belongs in the travel world
-occasionally, not at every stop.
+for a brutal response. Unlicensed custody violations stay minor --- a scolding
+or civil fine, nothing more (see
+[Licensing System](../world/systems/trainers/licensing.md)).
+Routine enforcement belongs in the travel world occasionally, not at every stop.
 
 
 ## Organization

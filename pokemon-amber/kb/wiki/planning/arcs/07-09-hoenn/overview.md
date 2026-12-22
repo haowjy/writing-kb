@@ -18,10 +18,11 @@ Hoenn should feel broad, sun-bright, and adventurous on the surface while carryi
 
 ## Current Direction
 
+- **Pre-arc baseline (`[ch17.5 draft]`):** Before Amber reaches Hoenn, ancient golems (Regis) are sighted near newly exposed ruins in Hoenn (alongside Sinnoh), while Groudon/Kyogre disasters have **not** started yet (those wait for Magma/Aqua interference). Early Hoenn environmental radicals are already obstructing Mystery Dungeon surveys; for now, **Team Aqua and Team Magma** began as the same environmental movement before fracturing under two leaders.
 - **Placement:** Hoenn remains Amber's age-16 conference year. Ceruledge's reunion and the roughly two-year Alonso/Mystery Dungeon adventurer interval follow before Sinnoh; Ashura's placement is later direction, not a fixed next arc.
 - **Trainer arc:** Amber establishes herself in a new region, builds a Hoenn roster, and wins the Hoenn junior conference as the youngest ever winner.
 - **Emotional spine:** Trapinch/Flygon's Kanto-to-Hoenn abandonment storyline is a major internal Hoenn throughline. Amber rescued Trapinch and took custody in Kanto; Hoenn owns the former-trainer confrontation and major evolution payoff, not the initial acquisition.
-- **Power seed:** Amber acquires Mega Stones here but cannot fully use them yet.
+- **Power seed:** Amber acquires Mega Stones here without Key Stone mastery yet; for now, Hoenn introduces the first **unintentional Mega Evolutions**, with consistent intentional Mega Evolution coming much later (more than four years after chapter 18, probably in Kalos).
 - **Ceruledge lane:** Ceruledge appears on the enemy side during the crisis, making Hoenn the first time Amber sees what Rocket theft grew into.
 - **Zinnia lane:** Amber and Zinnia should cross paths here for the first time, but Hoenn does not pay off the Delta Episode yet. It only creates the relationship and the unfinished obligation.
 

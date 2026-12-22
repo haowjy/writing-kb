@@ -68,6 +68,12 @@ How Pokemon training, licensing, and cultural expectations evolved from noble pr
 
 ## Social Norms & Expectations
 
+### Language, Etiquette & Battle Tradition
+
+- **In-world phrasing ("journey"):** Characters --- especially young trainers --- speak of going on a **journey**, not "the circuit." See [Vocabulary](../../../../vocab.md).
+- **Official battle wagers:** trainer battles carry an above-board wager, a core-games tradition. See [Economy & Currency](../../society/economics/index.md).
+- **Formal etiquette (Big 4 regions):** The four core regions (Kanto, Johto, Hoenn, Sinnoh) are grounded in Japanese cultural norms; formal League and interregional greetings use bowing rather than Western handshakes (`[ch17.5 draft]`).
+
 ### Age Norms
 
 **14-18: Standard Training Years ("College Equivalent"):**

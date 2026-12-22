@@ -35,7 +35,7 @@ Charcadet evolves into Ceruledge under Rocket. Its reunion with Amber occurs aft
 
 ### Sam
 
-Young Oak, approximately fifteen and time-displaced by Celebi, is in the forest. Amber meets him. Oak has carried that memory for about forty-seven years. He doesn't warn present-day Amber about 4Ever because he's afraid of breaking the timeline — self-imposed restraint, not a rule she gave him.
+Young Oak, approximately fifteen and time-displaced by Celebi, is in the forest. Amber meets him, Ditto with her. Oak has carried that memory for about forty-seven years. He doesn't warn present-day Amber about 4Ever because he's afraid of breaking the timeline — self-imposed restraint, not a rule she gave him. That memory is also why he later keeps Fuji's Ditto out of his report to Lance; see the [Arc 0 handoff](../00-perfect-family/handoff.md).
 
 ---
 

@@ -77,6 +77,8 @@ The town's most prestigious institution, established by former Champion Samuel O
 - Major economic driver for the town
 - Destination for visiting researchers and trainers
 
+*Lab interior and ranch (drafting / [ch17.5 draft]):* The laboratory follows the anime layout --- tall windows, an enormous computer/video screen, humming machines along the walls, and shelves packed with books and carefully labeled Pokeballs, with **no specimen tanks** (specimen tanks make Oak read as sinister). On Oak's ranch, recurring fixtures from Amber's four years of care include Dragonite resting beneath a tree with Nidoran, Tauros with Pidgey at its feet, a labeled Pokeball wall of daily familiarity, and Nidorino's eye-drop care routine.
+
 **Pallet House:**
 Breakfast restaurant/diner owned and operated by Delia Ketchum (inherited from her mother). Serves:
 - Local fishermen (early morning crowd)
@@ -139,8 +141,10 @@ record is in the [timeline](../../../continuity/timeline.md) and the
   breaks working at Oak's ranch and laboratory
 - Oak's staff and research Pokemon become her strongest Pallet community while
   her school relationships remain thin
-- Amber, Reid, and Nora complete middle school normally at 14 as Oak's three
-  sponsored Pallet graduates; Ash and Gary are 13 with one school year left
+- Amber, Reid, and Nora complete middle school normally at 14, in the year Oak
+  sponsors four graduates instead of his usual three
+  ([Kanto Year 1 overview](../../../planning/arcs/01-kanto-year-1/overview.md)).
+  Ash and Gary are 13 with one school year left
 - Oak gives Amber the starter speech alone, registers Ditto on her license, and
   offers her one of the three cohort starters, which she declines [ch18 draft];
   the lab party and her departure north along Route 1 are planned
@@ -156,7 +160,7 @@ Connects Pallet Town to Viridian City to the north. Traditional route for beginn
 Nearest major city, accessible via Route 1. Location of Viridian Forest and Viridian Gym.
 
 **Regional Significance:**
-While small, Pallet Town holds regional importance due to Oak's lab and his role as former Champion. Oak's lab gives his sponsored graduates their starters: in Amber's year, Cyndaquil, Eevee and Electrike, two of them imports from Johto and Hoenn [ch18 draft]. The later offer of Charmander, Bulbasaur and Squirtle to Ash's cohort is a one-time consequence of Oak's partial rehabilitation, not a routine Kanto-starter giveaway; see [Professor Oak](../../characters/humans/professor-oak.md).
+While small, Pallet Town holds regional importance due to Oak's lab and his role as former Champion. Oak's lab gives his sponsored graduates their starters: in Amber's year, Cyndaquil, Eevee and Electrike --- with Cyndaquil and Electrike new to Kanto as gifts from visiting professors from Johto and Hoenn [ch18 draft]. Kanto starters (Charmander, Bulbasaur, Squirtle) are even rarer than Eevee, and Oak does not keep them at his lab before Ash's year; offering them to Ash's cohort is a one-time consequence of Oak's partial rehabilitation, not a routine giveaway. See [Professor Oak](../../characters/humans/professor-oak.md).
 
 ## Trivia & Notes
 

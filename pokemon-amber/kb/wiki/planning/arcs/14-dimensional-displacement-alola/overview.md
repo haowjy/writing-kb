@@ -146,7 +146,7 @@ The strongest current throughline is a **new Alolan Magikarp**, distinct from Am
 - It appears to understand more than expected and repeatedly throws itself into danger.
 - Possible explanations include Ultra Wormhole residue, strange currents, Tapu influence, or ambient Ultra energy, but the arc should avoid over-explaining it early.
 
-The payoff is **Magikarp -> Gyarados**, but that payoff should stay frightening. A real Gyarados is not an instant wish-fulfillment prize. The line matters because it rhymes with Amber's Chapter 1 fear and her long shift away from treating Pokemon like game pieces toward treating them as living beings who demand responsibility.
+The payoff is **Magikarp -> Gyarados**, but that payoff should stay frightening. A real Gyarados is not an instant wish-fulfillment prize. The line matters because it reframes Amber's old game-logic fantasy into real responsibility toward a living creature.
 
 ## Real-World Echo Beat
 
@@ -155,7 +155,7 @@ The brief mundane-world interlude may include Amber returning to her old dorm, b
 Preferred symbolic beat:
 
 - she finds an old game/emulator, or gets access to an old DS / Pokemon cartridge
-- the save state or battle state echoes Chapter 1's Gyarados fear, such as a Gyarados about to die to a Vulpix or similar humiliating game-logic mismatch
+- the save state or battle state stages a humiliating game-logic mismatch (such as a Gyarados about to die to a Vulpix) that underlines how hollow the game feels beside real Pokemon
 - the emotional point is that Pokemon media now feels thin, childish, and painful beside the living world she knows
 
 This beat should stay **symbolic rather than causal**. Aether locks onto Amber because of Amber's body, signature, residue, or dimensional trace, not because of the game.

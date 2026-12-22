@@ -53,7 +53,7 @@ Mary and Amber track down the stolen Oddish through Celadon's item shops, where 
 ### Chapter 10: Resolution
 Kaede's situation is resolved when Mary and Amber bring Erika to help ([Ch.10](https://github.com/haowjy/pokemon-amber/blob/main/story/ch10/chapter10.md)):
 
-**Brother's Condition:** Kaede lives in a cramped apartment (mattress in corner, milk crate furniture, cardboard-patched window) in the Factory Ward. Her six-year-old brother Hiro suffers from Sludge Fever, a pollution-related illness spreading through their impoverished district.
+**Brother's Condition:** Kaede lives in a cramped apartment (mattress in corner, milk crate furniture, cardboard-patched window) in the Factory Ward. Her six-year-old brother Hiro suffers from Sludge Fever, a pollution-related illness spreading through their impoverished district. While Erika finishes her Gym match before coming to the apartment, Oddish's spores keep Hiro temporarily stable rather than actively crashing during the wait.
 
 **Hospital Rejection:** Hospitals refused treatment without "proper registration," leaving Kaede with no legal options. Her attempted theft and HP UP recreation were born from pure desperation.
 

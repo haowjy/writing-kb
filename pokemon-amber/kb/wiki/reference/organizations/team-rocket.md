@@ -8,7 +8,7 @@ Team Rocket is Kanto's embedded nationalist-criminal institution: a federation o
 
 Rocket grew from Kanto separatist infrastructure during the first secession war: moving and secret bases, depots and labs, codes and communications, false identities, covert procurement and breeding, smuggling routes, and intelligence. Oak's peace left some participants unwilling to demobilize; they kept that machinery underground.
 
-Madame Boss, a Silvertail merchant-clan financier rather than a noble, organized and professionalized the survivors. Her primary lesson from the war is that Kanto lost for want of money: money buys supplies, silence, officials, scientists, and loyalty. Her commercial, logistics, breeding, and courier networks had supplied Kanto during the war; she converted the surviving infrastructure into a criminal-financial organization. The exact naming moment remains open.
+Madame Boss, a Silvertail merchant-clan financier rather than a noble, organized and professionalized the survivors. Her primary lesson from the war is that Kanto lost for want of money: money buys supplies, silence, officials, scientists, and loyalty. Her commercial, logistics, breeding, and courier networks had supplied Kanto during the war; she converted the surviving infrastructure into a criminal-financial organization, which disillusioned parts of the separatist wing and fractured Team Rocket from within. After returning from his trainer journey, Giovanni took control of Team Rocket from Madame Boss by siding with the separatist faction and convincing them that crime is necessary to fund renewed war efforts and hurt Johto. The exact naming moment remains open.
 
 Rocket's nationalist story — Oak proved Kanto could lead and then betrayed independence — is contested. Kanto's colonial history makes the underlying grievance substantially legitimate; it does not validate Rocket's coercion or later imperial direction.
 
@@ -47,7 +47,18 @@ There is still a command structure from Giovanni and Admins through commanders
 and handlers to squad leaders, but lower instructions favor prices,
 priorities, and desired outcomes over documented methods. This autonomy creates
 plausible deniability: successful unsanctioned methods may be rewarded, while a
-captured squad can be disavowed as independent.
+captured squad can be disavowed as independent. For now, low-level field grunts
+are barely trainers: they are issued random common Pokemon for numerical
+advantage, release multiple at once, and give crude plain commands ("attack
+them!") rather than proper battle move calls.
+
+By `[ch17.5 draft]`, international authorities know Team Rocket by name: red-R
+uniformed trainers have been spotted near legendary disturbances across regions,
+consistently one step ahead of the Leagues and Jenny branches. Because the
+authorities have no chargeable proof yet beyond trainers responding to
+sightings, they issue a watch-and-report order while suspecting Rocket of
+provoking or capturing legendaries. See [International
+Police](international-police.md).
 
 Rocket also appears in gambling, loans, protection, smuggling, and the
 under-resourced gaps where it supplies money, order, or work. Its more deeply

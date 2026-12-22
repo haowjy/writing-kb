@@ -4,7 +4,7 @@ status: drafting
 
 # Ditto
 
-Amber's first Pokemon. Fuji's trained weapon during the Pallet chapters. After the timeskip, a copier with a short memory, not a stored arsenal.
+Amber's first Pokemon — always referred to with **`it`** pronouns (never `"he"` or `"him"`). Fuji's trained weapon during the Pallet chapters; after the timeskip, a playful, mellow copier with a short combat memory buffer.
 
 ## Origin
 
@@ -24,9 +24,9 @@ Fuji drilled high-value forms until they stayed available on command, triggered 
 
 ## What It Actually Is
 
-Under the training: a Mew-descended Pokemon. Mew is curious, playful, life-affirming. That's in there. Fuji built the weapon. He never particularly tried to break what was underneath.
+Under the training sits a Mew-descended Pokemon with a touch of humanity alongside Mew's curiosity, playfulness, and life-affirming nature. Fuji built the weapon without ever trying to break what lived underneath.
 
-Playfulness is Mew-nature, not a trained trait and not something Amber taught. She gave it room.
+Playfulness comes from Mew-nature rather than Amber's training — Amber simply gave it room.
 
 ## The Killing Arc (ch13–16)
 
@@ -49,7 +49,7 @@ Amber didn't try to bond with Ditto. She was living in Fuji's apartment, scared,
 
 Ditto chose Amber as its trainer and partner over Fuji. Traveling with her follows from that choice. Playfulness and curiosity are personality, not a travel goal.
 
-At the end of ch16, Oak catches Ditto from the scorched yard. Ditto goes in the ball without resistance. Oak gives it to Amber at the end of ch17.
+At the end of ch16, Oak catches Ditto from the scorched yard; Ditto enters the ball without resistance. During his ch17.5 call with [Lance](../../humans/lance.md), Oak deliberately hides Ditto from the League so he can give it to Amber at the end of ch17 — see [Professor Oak](../../humans/professor-oak.md) for the decision and its reason.
 
 Amber treats it as a normal game-Ditto until the journey: transform what's in front of you. She does not know about the memory buffer, the Mew origin, or Fuji's protocols as a system. She finds the buffer on the road. Why it can do that stays later.
 
@@ -72,15 +72,15 @@ Ranch life already included Amber playing with other Pokemon. Ordinary sharing i
 
 **Pallet attack**
 
-- Fuji's drilled protocols were then current: Gyarados, Nidoking, Rhydon, Gengar, Arcanine, Ninetales
+- Fuji's drilled protocols were active then (Gyarados [ch13] and Dragonite [ch16] appear on the page; the rest of Fuji's drilled list stays unwritten, with earlier Arcanine ideas explicitly dropped)
 
 **Journey start**
 
 - Those protocols are gone from disuse. Ranch aces were never kept either
-- What enters the buffer depends on what Ditto wants to hold and can hold, not on automatically storing every copy
+- What enters the buffer depends on what Ditto wants to hold and can hold, rather than automatically storing every copy
 - A held form fades in about 1–3 days unless recopied
 - About 10 held forms before they jumble. That cap can move if Ditto trains the memory itself; how, and whether emotion can bind forms Fuji never got, is not decided
-- Toolkit: live copy, plus whatever it is currently holding. No stored protocol list
+- Toolkit: live copy, plus whatever it is currently holding, with rapid mid-combat multi-form transformation chaining across available forms. No stored protocol list
 - A live strong Pokemon in front of it is still dangerous. An absent one is not
 - Teammates are reliable live models. Recopying them is how a form stays in the buffer
 

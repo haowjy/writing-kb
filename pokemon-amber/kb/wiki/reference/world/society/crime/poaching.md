@@ -71,6 +71,9 @@ which gives "hunter" a broadly shady but not automatically conclusive meaning.
   - Individual licensed trainers take personal custody under badge-based carry
     limits. Commercial hunters can extract for many buyers and therefore alter
     a habitat at a scale no single trainer can.
+  - Ordinary poachers subdue Pokemon by force and physical confinement and often
+    cannot control poached Pokemon directly; Team Rocket's concealed research
+    branches supply contraband control gadgets to force compliance (for now).
   - A normal encounter leaves a wild Pokemon opportunities to flee, defeat the
     trainer, resist a ball, or recover elsewhere after fainting. Poachers first
     eliminate escape, then continue until a ball succeeds.

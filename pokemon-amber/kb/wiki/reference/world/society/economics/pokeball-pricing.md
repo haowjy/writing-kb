@@ -78,6 +78,7 @@ Pokeballs represent one of the most significant technological achievements in th
 **Strategic Catching:**
 - Can't spam balls at every Pokemon
 - Must evaluate: "Is this worth ₽200?"
+- Ball-spam lockdown chases are not a recognized technique at these prices; see [Pokeball Technology](../../technology/pokeball-technology.md)
 - Rare Pokemon sightings without available balls = heartbreak
 - Trading becomes more valuable than catching
 
@@ -121,7 +122,7 @@ Pokeballs represent one of the most significant technological achievements in th
 - Equipment replacement: varies
 
 **Sponsorship Advantage:**
-- Professor Oak's sponsorship supplies Amber's Pokeballs, an advantage over normal starter support; the amount is not yet on the page
+- Professor Oak's sponsorship supplies Amber with 50 free standard Pokeballs (worth ₽10,000; planned, not yet on the page), a major advantage over normal starter support, though Amber still dreads running out and paying out of pocket
 - Gym scholarships may provide pokeballs
 - Wealthy families can afford full teams immediately
 - Poor families rely on child earning their own pokeballs

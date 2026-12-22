@@ -6,41 +6,34 @@ Approximately sixty-two in the story present, Oak is Amber's primary mentor and 
 
 ## Role in Story
 
-- Gives Ditto to Amber at the end of ch17
-- Registers Ditto to Amber on her trainer license and offers her one of this
-  year's three cohort starters, which she declines [ch18 draft]
-- Planned for the rest of ch18: hands her a prototype Pokedex at the lab party
-- Active mentor in the background throughout Arc 1 — not helicopter parenting, but present
+- Gives Ditto to Amber at the end of ch17 after deliberately hiding it from Lance during their ch17.5 call
+- Gives Amber his game-opening speech alone in the lab; she presses the pedestal button and the domes rise on this year's three cohort starters, Cyndaquil and Electrike from Johto and Hoenn and the Kanto-native Eevee [ch18 draft]. Drafting, not yet on the page: Oak presents them as if she were picking one. She smiles, shakes her head and holds out Ditto's ball. He nods, registers Ditto on her new trainer license, and hands back the ball and ID with a playful version of the games' new-starter congratulations.
+- Normally sponsors three Pallet graduates per year, each choosing one of three starters; four this year, an exception, since Amber already holds Ditto and declines one. Kanto starters are rarer than Eevee and unavailable under Oak's pardon, so no Bulbasaur appears at the lab yet.
+- Planned for the rest of ch18: the lab party's practical gifts and a prototype Pokedex; Oak's departure supplies also include a case of fifty free standard Pokeballs (worth ₽10,000 at ₽200 each) [ch19 plan]
+- Active mentor in the background throughout Arc 1 — present without hovering
 - The Sam/4Ever connection runs quietly beneath every scene between them
+
+## Demeanor and Private Guilt
+
+Oak blends anime warmth, Adventures-style authority and battle history, and political guilt from the secession war.
+
+- **Tough old man:** Oak is tough on the outside and tough on the inside too. He does not complain much about injuries, age, or burdens. Beneath the friendly professor surface, his former Champion combat sturdiness and physical presence remain intact; Lance recognizes him as genuinely sturdy rather than frail.
+- **Warmth and grandpa banter:** With Amber and children, Oak is reassuring and occasionally playfully dry — flexing a bandaged arm to joke `"Grandpa's not that weak, you know!"` [ch17] or raising a finger with `"Let me finish"` when Amber jumps ahead [ch18 draft].
+- **Restrained guilt:** Privately he is quieter and tightly controlled. Guilt over the war leaks through brief understated lines (`"I didn't"` [ch17.5]) and physical tells (trembling hands [ch17.5], the tightened jaw at `"Traitor"` [ch16]), never self-diagnosing monologues explaining how he failed as Champion.
 
 ## Amber's Preparation
 
-During Amber's four years in Pallet, she helps out at his ranch and laboratory,
-including recording Pokemon interactions for his bond research.
-
-His trust rests on more than technical competence. He has watched Amber work
-with many Pokemon and sees that she notices when they disagree with her rather
-than treating obedience as the only sign of success. He therefore trusts her
-judgment on the road while telling her to let her Pokemon challenge it.
+During Amber's four years in Pallet, she spends afternoons and weekends naturally playing with, caring for, and helping log ranch Pokemon while Oak observes Pokemon and children together for his bond research. She graduates middle school normally at fourteen without special academic fast-tracking or college-level assignments from Oak. Oak trusts her more than her record explains, because he already met her future self during the 4Ever events. The trust shows in gifts and access, never in a speech about standards.
 
 ## Prototype Pokedex (planned, ch18)
 
-Not yet on the page; the chapter 18 plan places it at the lab party. The
-prototype scans an image and reads an approximate level (a power estimate from
-type-energy readings), estimated height, estimated weight, and type. It cannot
-name the species yet. Amber asks whether it has "no wacky descriptions?"; Oak
-takes the idea seriously, and next year's version adds names and descriptions
-drawn from historical folklore accounts, which is why the entries read strangely.
-Amber realizes she may have caused those descriptions.
+Not yet on the page; the chapter 18 plan places it at the lab party. The prototype scans an image and reads an approximate **level** (literally called level, calculated in-world as an approximate power estimate from type-energy readings), estimated height, estimated weight, and type, plus a route-compass bearing pointing toward the nearest maintained route (incorporating ordinary trainer compass tech). It cannot name the species yet. Amber asks whether it has `"no wacky descriptions?"`; Oak takes the idea seriously, and next year's version adds names and descriptions drawn from historical folklore accounts, explaining why early entries read absurdly. Amber realizes she may have caused those descriptions.
 
-## Workbench Mega Stone (planned, ch18)
+## Workbench Mega Stone and Rowan (planned, ch18)
 
-An unlabeled Mega Stone sits on Oak's workbench. Amber recognizes what kind of
-object it is but not its species, and does not ask, because explaining her
-recognition would expose knowledge she should not have. The package box beside
-it names Professor Rowan as the sender; Steven Stone as a second sender is
-undecided. The stone belongs to Oak and Rowan's joint research on how bonds let
-Pokemon grow stronger, which later leads to Mega Evolution.
+Oak is excluded from Project X, but [Professor Rowan](professor-rowan.md) — a senior Sinnoh evolution specialist inside Project X and Oak's longstanding argumentative academic colleague — privately consults with him and leaks the bond variable. Rowan sends Oak an unlabeled marble-like Mega Stone (author-only: **Kangaskhanite**, with an S-shaped band inside) for joint research, beginning Rowan's four-year Kanto period.
+
+In ch18 the stone sits on Oak's workbench beside its package box naming Rowan as the sender (Steven Stone as a second sender remains undecided). Amber recognizes what kind of object it is without knowing its species, and keeps quiet because explaining her recognition would expose knowledge she should not have. Oak is still investigating what the stone does; intentional Mega Evolution mastery lies more than four years beyond ch18 (with early unintentional instances in Hoenn and deliberate control much later, possibly Kalos).
 
 ## The Secession War
 
@@ -50,9 +43,12 @@ The bloodshed changed him. Oak turned toward negotiation, abandoned the secessio
 
 The secession arose from a substantially legitimate Kanto grievance against a Johto-led colonial order, without making Oak's use of force uncomplicated. This history informs, but does not wholly define, his bond research: Oak learned that power without reciprocal trust can be catastrophic, and he now seeks a way to cultivate strength without exploitation. See [Kanto–Johto Colonial Integration and First Kanto Secession](../../world/history/kanto-johto-unification-war.md).
 
-## Lance
+## Lance, Ditto, and Dr. Fuji
 
-Oak personally remembers Lance as a child of roughly eight to ten during Oak's Champion years. Their present relationship is formal, and Lance's political authority can put them in conflict, but Lance's longstanding respect for Oak remains part of the relationship.
+Oak personally remembers Lance as a child of roughly eight to ten during Oak's Champion years. Their present relationship is formal: Oak respects the Champion's office while staying wary of Lance's political authority, and Lance's longstanding respect for Oak sits alongside deep postwar distrust.
+
+- **Hiding Fuji's Ditto from Lance:** During their ch17.5 call, Oak deliberately withholds Fuji's Ditto when Lance asks `"Is that all?"` [ch17.5]; the plan adds a visible hesitation before he answers. He does this because he remembers, from the 4Ever events, that future Amber has a Ditto, and he wants to hand this one to her without the League confiscating it.
+- **No personal history with Dr. Fuji:** Oak did not know [Dr. Fuji](dr-fuji.md) personally and only learned his name after the arrest. Their sole prior contact was one forgotten handshake at a public Celadon University grant ceremony.
 
 ## Current Permitted Team
 

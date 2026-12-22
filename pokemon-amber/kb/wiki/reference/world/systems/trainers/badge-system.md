@@ -113,6 +113,7 @@ Quests are freelance work posted at Pokemon Centers. Legally, quests require a v
 
 ## Regional Variations
 
+- Gym badges are a Kanto and Japan-coded Big-4 regional tradition (Kanto, Johto, Hoenn, Sinnoh) rather than a universal global institution. Foreign travelers from outside this cultural sphere --- such as Paldea, whose culture centers on exploration and the Treasure Hunt --- do not naturally know how badges work. See [Paldean Knighthood](../../society/paldea-knighthood.md) and [Adventurer System](adventurer-system.md).
 - Kanto‑Johto recognizes a wide network of government‑approved gyms; League‑pillar gyms are a subset whose Elite Badges count for elite qualification
 - Other regions vary in how many pillar gyms they recognize and how Elite Badges are treated
 

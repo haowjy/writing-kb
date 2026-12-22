@@ -277,17 +277,12 @@ The tragedy is therefore not that Kyle cares too much about injustice. It is
 that injustice gives his rage moral permission, and every violent consequence
 can then be reinterpreted as another injustice committed against him.
 
-### Likely Second Partner: Riolu
+### Second Partner: Riolu
 
-- Koichi sends Kyle to Professor Oak around the start of his journey to receive
-  a second Pokemon selected or arranged for him.
-- Current likely species: **Riolu**.
-- Riolu gives the Dojo heir an aura-sensitive partner with a different growth
-  lane from Mankey's wild physicality.
-- Oak's exact reason for holding/placing Riolu, whether it is an egg or already
-  active, and why Koichi trusts Oak with the placement remain open.
-- Working Route 1 direction: Kyle has just left Oak's lab with Riolu and is
-  traveling north when he encounters the Rocket grunts and Mew.
+- Koichi sends Kyle to [Professor Oak](professor-oak.md) around the start of his journey specifically to receive **Riolu**.
+- Riolu gives the Dojo heir an aura-sensitive partner with a different growth lane from Mankey's wild physicality (and takes Riolu out of Pallet's starter pool for Amber's cohort).
+- Oak's exact reason for holding/placing Riolu, whether it is an egg or already active, and why Koichi trusts Oak with the placement remain open.
+- Working Route 1 direction: Kyle has just left Oak's lab with Riolu and is traveling north when he encounters the Rocket grunts and Mew.
 
 ### Team By Tournament (Year 1)
 - Mankey's evolution to Primeape and eventual tragic Annihilape are settled as
@@ -309,7 +304,7 @@ can then be reinterpreted as another injustice committed against him.
 
 **When They Meet:**
 - **Kyle's state:** Newly traveling after normal graduation, with no badges;
-  he has just left Oak after receiving the likely Riolu placement.
+  he has just left Oak after receiving Riolu.
 - **Journey:** Traditional Dojo walking journey (by choice and honor)
 - **Tactically weak:** Strong Pokemon, poor strategy, reckless
 - **Gets lost frequently:** Navigation is terrible
@@ -501,6 +496,7 @@ did not. This is an early wound, not evidence that Kyle lacks potential.
   delayed the Dojo's loss will not become the heir needed to prevent it later
 - **Sabrina relationship:** respect/recognition possible, companion role not intended
 - **Fighting aura mastery:** further development as he matures beyond the Dojo's narrow expectations
+- **Future war fault-line (for now):** if Kanto enters a wider war, Kyle would likely fight to defend his homeland of Kanto.
 
 ## Narrative Function
 

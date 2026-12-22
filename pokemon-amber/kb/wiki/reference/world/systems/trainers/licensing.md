@@ -12,8 +12,12 @@ How trainer credentials, carry limits, and recognized tiers work. The licensing 
 - Every person legally allowed 1 Pokemon without paperwork
 - Foundational right in Pokemon society
 - Can travel, battle casually with one companion
-- Often family Pokemon, childhood gift, or companion
+- Often family Pokemon, childhood gift, or companion; for now, holding one of a parent's Pokemon is how most unlicensed juniors start out
 - **Cannot catch additional Pokemon** without Trainer License
+
+**Unlicensed Custody Violations (for now):**
+- Carrying more than one Pokemon without a Trainer License is treated like minor alcohol possession: a civil fine and scolding rather than criminal prosecution, even if a kid tries to run. Casual public battling does not add a separate compound offense.
+- Unlicensed youths sometimes try to skirt the one-Pokemon limit by pooling friends' Pokemon under one leader's command during a battle, which draws a Ranger scolding. See [Ranger Union](../../../organizations/ranger-union.md).
 
 **Who Has Just One:**
 - Regular citizens with companion Pokemon
@@ -86,7 +90,7 @@ Carry limits scale with demonstrated competency. The license is the floor; badge
 | 4 Gym Badges | 6 Pokemon |
 
 **Trainer License:**
-- Obtained separately from Trainer ID --- requires passing a more substantive competency evaluation
+- Obtained separately from Trainer ID --- requires graduating middle school first (normally at age 14, with no early-departure exceptions) and passing a more substantive competency evaluation
 - Unlocks carry limit of 3; this is the first real team-building threshold
 - Most journeying trainers get their license before or shortly after their first badge
 

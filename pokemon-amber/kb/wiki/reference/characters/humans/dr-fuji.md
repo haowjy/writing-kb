@@ -22,7 +22,7 @@ The successful synthesis was, by Fuji's own admission, "more luck than science."
 ## History / Backstory
 
 ### Revealed in Story
-Dr. (Tenma) Fuji was formerly a respected researcher at Celadon University who received major research grants from Champion Oak ([Ch.16](https://github.com/haowjy/pokemon-amber/blob/main/story/ch16/chapter16.md)). He was married to Delia (later Delia Ketchum) and had a daughter named Amber who died in a collateral civilian disaster during the Kanto-Johto secession war while Fuji was away working on Project Chimera ([Ch.11](https://github.com/haowjy/pokemon-amber/blob/main/story/ch11/chapter11.md)).
+Dr. (Tenma) Fuji was formerly a respected researcher at Celadon University who won a public research grant where then-Champion Oak shook his hand at the ceremony — Oak did not know him personally and only learned his name after the arrest ([Ch.16](https://github.com/haowjy/pokemon-amber/blob/main/story/ch16/chapter16.md)). He was married to Delia (later Delia Ketchum) and had a daughter named Amber who died in a collateral civilian disaster during the Kanto-Johto secession war while Fuji was away working on Project Chimera ([Ch.11](https://github.com/haowjy/pokemon-amber/blob/main/story/ch11/chapter11.md)).
 
 Unable to accept his daughter's death, Dr. Fuji began working with Team Rocket on genetic cloning experiments ([Ch.1](https://github.com/haowjy/pokemon-amber/blob/main/story/ch1/chapter1.md), [Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md)). His research culminated in creating both Mewtwo and multiple clone tanks, including one containing Amber's genetic material ([Ch.1](https://github.com/haowjy/pokemon-amber/blob/main/story/ch1/chapter1.md)).
 
@@ -42,9 +42,9 @@ While Fuji was away working on Project Chimera, Amber died in a collateral civil
 
 Her death broke him. He retreated to his basement lab --- obsessive research by day, alcohol by night, the line between the two blurring until there wasn't one. He pursued increasingly unethical research proposals through legitimate institutions and was rejected by all of them. Each rejection pushed him further into the bottle and deeper into the work.
 
-Delia tried to reach him. She was grieving too, and she told herself the drinking and the obsession were temporary --- that the man she married was still in there. But alcohol and grief eroded his impulse control in stages: withdrawal first, then verbal cruelty, then the kind of anger that made her flinch when he moved too fast. The violence didn't arrive all at once. It escalated from drunkenness --- he wasn't a violent man who drank, he was a drunk who became violent. She endured it longer than she should have because she could see the grief underneath and kept believing it would pass. It didn't. She finally left and filed for divorce --- easy case, well-documented history. Open and shut.
+Delia tried to reach him. She was grieving too, and she told herself the drinking and the obsession were temporary --- that the man she married was still in there. Alcohol and grief eroded his impulse control in stages: withdrawal first, then verbal cruelty, then drunken violence that escalated into hitting her. She endured it longer than she should have because she could see the grief underneath and kept believing it would pass. It didn't. She finally left and filed for divorce --- an easy, well-documented case.
 
-With Delia gone, the drinking continued but there was no one left to take it out on. Just the bottles and the research notes and the empty house. He was at rock bottom when Giovanni found him --- not a grieving scientist with a controversial proposal, but a drunk in a basement surrounded by failed experiments and empty bottles. Giovanni offered the one thing that could pull him back: funding, facilities, and broad scientific latitude that knowingly included Fuji's resurrection work. Fuji didn't hesitate.
+With Delia gone, the drinking continued with no one left to take it out on --- just bottles, research notes, and an empty house. He was at rock bottom when Giovanni found him, drunk in a basement surrounded by failed experiments and empty bottles. Giovanni offered the one thing that could pull him back: funding, facilities, and broad scientific latitude that knowingly included Fuji's resurrection work. Fuji didn't hesitate.
 
 **The Team Rocket Years (~12 years ago to present):**
 Giovanni gave him a lab, funding, and broad scientific autonomy that knowingly allowed Fuji's resurrection work, and Fuji quit drinking. He stayed sober about twelve years. That sobriety is what let him rebuild into someone composed and competent enough to run Project Chimera. See [The Alcohol Timeline](#the-alcohol-timeline) below.
@@ -66,7 +66,7 @@ When Mewtwo awakened with immense psychic power, the energy surge pulled a consc
 Fuji initially appears as a protective figure who rescues Amber from the destroyed laboratory ([Ch.1](https://github.com/haowjy/pokemon-amber/blob/main/story/ch1/chapter1.md)). The concerning patterns follow quickly:
 - Obsessively recreates Amber's original life down to exact dress replicas ([Ch.3](https://github.com/haowjy/pokemon-amber/blob/main/story/ch3/chapter3.md))
 - Shows increasing frustration when Amber doesn't match his memories ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
-- Participates in Team Rocket meetings with cool, professional distance ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
+- Participates in Team Rocket meetings with cool professional distance, though his fixation on Amber can still catch him genuinely off guard when interrupted ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
 
 ### Middle Chapters: The Mask Slips (Ch.7-10)
 What he is starts showing through:
@@ -89,16 +89,16 @@ Fuji's drinking tracks one variable: whether he has a purpose. When he has one, 
 | Basement years (~12y before story) | Rock bottom. Escalating violence toward Delia | Amber's death |
 | Team Rocket years (~12y) | **Sober.** Composed, competent | Giovanni: lab, funding, and autonomy that permits his resurrection work |
 | Ch 6 --- Ch 17 | Relapse, escalating | Surveillance photos of Delia with Stephen |
-| After Ch 17.5 (drafting) | Raging. Openly the drunk scientist | Losing Amber: Oak gives her Ditto and she stays in Pallet |
-| Clone-family era (+5-10y) | **Sober again.** Present, capable, a good father | Giovanni: new Ambertwo |
+| After Ch 17.5 / later Rocket era (drafting) | Openly drunk, high-functioning alcoholic scientist | Losing Amber: arrested, stripped of Ditto, and recognizing she is a failed clone he cannot fix |
+| Clone-family era (+5-10y, drafting — see flags below) | Volatile / Rick Sanchez-style high-functioning drunk scientist (does brilliant work drunk and wrecks things drunk) | Giovanni's new Ambertwo / Mewtwo #2 program |
 
-**Basement years.** Obsessive research by day, alcohol by night. The violence grew out of the drinking, in stages: withdrawal, then verbal cruelty, then the anger that made Delia flinch. She left and filed.
+**Basement years.** Obsessive research by day, alcohol by night. The violence grew out of the drinking in stages: withdrawal, verbal cruelty, and finally hitting Delia. She left and filed.
 
 **The Team Rocket years.** He quit. The composed Fuji of Ch 1-5 only exists because of this.
 
 **Ch 6 --- the relapse.** Domino hands him surveillance photos of Delia with Stephen. He had declined a drink minutes earlier and asked for water. After the photos he asks for whiskey, and whiskey stays his coping drink from here on. In Ch 11 he buys wine and tells himself it's a reunion gift. In Ch 13 he drinks that bottle alone on a log and murders Stephen. Through all of it he's impaired at the edges rather than visibly drunk.
 
-**After Ch 17.5 --- the raging phase (drafting).** He has lost Amber: Stephen is dead, he is arrested, and the daughter he resurrected stays with Delia and Oak. It breaks him for good.
+**After Ch 17.5 --- the openly drunk phase (drafting).** He has lost Amber: Stephen is dead, he is arrested, and by ch17.5 he accepts that Amber is a failed clone rather than his daughter. It breaks him for good.
 
 > [!FLAG] **Needs human review**: this phase was written when the page said Amber
 > escapes Fuji; chapters 17 and 17.5 instead have him arrested, then visited by
@@ -106,15 +106,11 @@ Fuji's drinking tracks one variable: whether he has a purpose. When he has one, 
 > Giovanni a clone "wouldn't be the same", which sits against the clone-family era
 > below. Flagged 2026-11-10.
 
-He drinks openly now and everyone around him knows, including the research staff he snaps at and lashes out at. Sometimes he does brilliant work drunk. Sometimes he just wrecks things. Nobody can predict which.
-
-**Clone-family era --- sober again.** Giovanni offers him another daughter and it works the same way it did the first time.
+He drinks openly now and everyone around him knows, including the research staff he snaps at and lashes out at. Like a bitter, high-functioning alcoholic scientist (Rick Sanchez energy), he still pulls off brilliant work while drunk and wrecks things while drunk, with no one able to predict which.
 
 ### What This Means
 
-Purpose is Fuji's real dependency, and alcohol floods in whenever the supply gets cut. Giovanni controls access to the resources and latitude that make Fuji's work possible. That structural enabling makes Giovanni culpable, without turning Fuji's later Pallet violence or personal collapse into Giovanni's direct act. See [Giovanni --- The Clone Family][clone-family].
-
-[clone-family]: https://github.com/haowjy/writing-kb/blob/main/pokemon-amber/kb/wiki/reference/characters/humans/giovanni.md#the-clone-family
+Purpose is Fuji's real dependency, and alcohol floods in whenever the supply gets cut. Giovanni controls access to the resources and latitude that make Fuji's work possible. That structural enabling makes Giovanni culpable, without turning Fuji's later Pallet violence or personal collapse into Giovanni's direct act. See [Giovanni --- The Clone Family](giovanni.md#the-clone-family).
 
 ## Personality
 
@@ -124,40 +120,41 @@ Purpose is Fuji's real dependency, and alcohol floods in whenever the supply get
 - Initially appears caring and protective toward Amber
 
 **What he actually is:**
-- He cannot tolerate Amber deviating from his memories of her. The obsession has been there for years, masked as paternal care ([Ch.3](https://github.com/haowjy/pokemon-amber/blob/main/story/ch3/chapter3.md), [Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
-- He genuinely believes the clone is his daughter and that Amber is gone only temporarily ([Ch.11](https://github.com/haowjy/pokemon-amber/blob/main/story/ch11/chapter11.md))
-- He doesn't actually see other people. They are obstacles or tools ([Ch.12](https://github.com/haowjy/pokemon-amber/blob/main/story/ch12/chapter12.md))
-- When he commits violence, he is calm. The detachment isn't strain --- it's complete ([Ch.12](https://github.com/haowjy/pokemon-amber/blob/main/story/ch12/chapter12.md), [Ch.15](https://github.com/haowjy/pokemon-amber/blob/main/story/ch15/chapter15.md))
+- Selfish rather than ideological: he shares Kanto nationalist resentment as personal grievance rather than political principle.
+- Through Ch. 11–16, he insists the clone is his daughter and cannot tolerate her deviating from his memories ([Ch.3](https://github.com/haowjy/pokemon-amber/blob/main/story/ch3/chapter3.md), [Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md), [Ch.11](https://github.com/haowjy/pokemon-amber/blob/main/story/ch11/chapter11.md)). By Ch. 17.5, he accepts that she is a failed clone and turns dejected because he understands cells, not how to clone or control a human mind and heart.
+- He treats other people as obstacles or tools ([Ch.12](https://github.com/haowjy/pokemon-amber/blob/main/story/ch12/chapter12.md)).
+- His basement violence toward Delia escalated from drunkenness; by Pallet, his murders are carried out with cold, functional detachment ([Ch.13](https://github.com/haowjy/pokemon-amber/blob/main/story/ch13/chapter13.md), [Ch.15](https://github.com/haowjy/pokemon-amber/blob/main/story/ch15/chapter15.md)).
 
 ## Relationships
-- **Amber (Clone)**: His resurrected daughter who needs to be "fixed" to match his memories ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
+- **Amber (Clone)**: Through Ch. 16, his resurrected daughter who needs to be "fixed" to match his memories ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md)). By Ch. 17.5, accepted as a failed clone who will never be his real daughter.
 - **Delia Ketchum**: His ex-wife. Despite her having left him, divorced him, and remarried, he still considers her his wife. He believes she'll come back once the "obstacles" are removed ([Ch.11-12](https://github.com/haowjy/pokemon-amber/blob/main/story/ch11/chapter11.md))
-- **Stephen Ketchum**: Delia's husband. Murdered ([Ch.12](https://github.com/haowjy/pokemon-amber/blob/main/story/ch12/chapter12.md))
+- **Stephen Ketchum**: Delia's husband. Murdered ([Ch.13](https://github.com/haowjy/pokemon-amber/blob/main/story/ch13/chapter13.md))
 - **Ash Ketchum**: Delia's son with Stephen. Technically Fuji's stepson. Fuji treats him as another obstacle
 - **Team Rocket**: Professional arrangement. Resources in exchange for genetic research ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
-- **Giovanni**: Deferred to but kept at arm's length. Purely transactional ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
+- **[Giovanni](giovanni.md)**: Unmistakably the boss. Fuji defers to him while keeping him at arm's length in a transactional arrangement ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md), ch17.5)
+- **[Blaine](blaine.md)**: Fellow Rocket scientist who lent Fuji his Magmar and pre-approved emergency serum use, then turned violently furious when Fuji wasted it on a domestic attack (ch17.5)
 
 ## Abilities / Possessions
 **Scientific Expertise:**
 - Advanced genetic engineering and cloning technology
-- Genetic engineering, cloning, and modification techniques; he was a close collaborator on an experimental augmentation serum but did not create it ([Ch.16](https://github.com/haowjy/pokemon-amber/blob/main/story/ch16/chapter16.md)).
+- Genetic engineering, cloning, and modification techniques; he collaborated closely on an experimental augmentation serum created by a now-dead colleague rather than inventing it himself ([Ch.16](https://github.com/haowjy/pokemon-amber/blob/main/story/ch16/chapter16.md)).
 - Forges official documents and identity records ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
 
 **Pokemon Team:**
-- **Ditto**: A failed Mew clone (legendary baseline). Exceptional transformation fidelity; can retain near-source strength and rehearse specific forms without a live model. In ch13, fires Hyper Beam on Stephen but deliberately weakens it; refuses the finishing Bite. In ch15-16 it still fights on his orders but refuses the lethal follow-through, and dissolves out of Dragonite form at the end of ch16. Not hardwired resistance --- a gradual collapse of compliance rooted in Mew-nature. See: `wiki/reference/characters/pokemon/amber-team/ditto.md`.
-- **Magmar**: Blaine's Pokemon in Fuji's hands ("That Magmar was mine" [ch17.5]). Fuji injects it with the serum; it forcibly evolves, obeys violent commands, and dies in the ch16 battle with Oak ([Ch.12](https://github.com/haowjy/pokemon-amber/blob/main/story/ch12/chapter12.md), [Ch.14-16](https://github.com/haowjy/pokemon-amber/blob/main/story/ch14/chapter14.md))
+- **[Ditto](../pokemon/amber-team/ditto.md)**: A failed Mew clone (legendary baseline). Exceptional transformation fidelity; can retain near-source strength and rehearse specific forms without a live model. In ch13, fires Hyper Beam on Stephen but deliberately weakens it; refuses the finishing Bite. In ch15-16 it still fights on his orders but refuses the lethal follow-through, and dissolves out of Dragonite form at the end of ch16. Its gradual collapse of compliance is rooted in Mew-nature rather than hardwired rebellion.
+- **Magmar**: [Blaine](blaine.md)'s Pokemon in Fuji's hands ("That Magmar was mine" [ch17.5]). Blaine had pre-approved emergency use of the serum; Fuji injects it during the Pallet attack, forcing evolution and violent obedience before Magmar dies fighting Oak ([Ch.12](https://github.com/haowjy/pokemon-amber/blob/main/story/ch12/chapter12.md), [Ch.14-16](https://github.com/haowjy/pokemon-amber/blob/main/story/ch14/chapter14.md))
 
 **Resources:**
 - Access to Team Rocket funding and facilities
 - Forged identity documents for Amber ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
-- A vial of Dr. Kihara's experimental augmentation serum [ch6]. Kihara, now dead, created it; Fuji was a close collaborator, not its creator. After the Pallet attack the vial's last drops are with Oak, who sends a sample to the League [ch17.5]. See [Pokemon Augmentation Technologies](../../world/technology/pokemon-augmentation.md).
+- A vial of the experimental strength-augmentation serum created by the late Dr. Kihara (provisionally named in ch6 — an assistant-invented placeholder still awaiting author approval). Kihara is dead and the research data was destroyed; Kihara had given Fuji one of his prototype vials [ch6]. After the Pallet attack the vial's last drops are with Oak, who sends a sample to the League [ch17.5]. See [Pokemon Augmentation Technologies](../../world/technology/pokemon-augmentation.md).
 
 ## Status
 Arrested after the Pallet attack [ch17]. Oak gives Fuji's Ditto to Amber [ch17]; the Magmar is dead [ch16]. In a Viridian detention cell, Giovanni and Blaine visit him; Blaine sets his own Magmar on him for wasting the one Fuji borrowed. Hours later the detention block explodes, and Lance glimpses a man vanish into an alley [ch17.5]. Not yet on the page (drafting): Fuji is publicly declared dead in the explosion and Giovanni keeps him off the books; see [After the detention block](#after-the-detention-block-drafting).
 
 ## After the Detention Block (drafting)
 
-None of this is on the page yet. Giovanni's "Let's just make him disappear for now" [ch17.5] reads to the reader as a death order; the truth stays hidden for a long time.
+None of this is on the page yet. Giovanni's "Let's just make him disappear for now" [ch17.5] reads to the reader as a death order; the truth stays hidden for a long time. Later Rocket biological advances and Mewtwo #2 eventually allow observers to infer that Fuji survived the explosion.
 
 - **Off the books.** Fuji is moved to a Rocket-aligned black site under a new identity, with handlers only and no outside contact. He is kept because he still has usable genius: he supplies frameworks for the second Mewtwo program (see [Mewtwo / Ambertwo](../../../planning/saga-threads/mewtwo-ambertwo.md), which leaves the extent of his part open). If he turns erratic, Rocket would kill him for real and keep the public story.
 - **Black-site years.** His research slows and he turns reflective and guilt-driven, writing letters he never sends about ethics, Amber and ending cycles.
@@ -166,8 +163,8 @@ None of this is on the page yet. Giovanni's "Let's just make him disappear for n
 
 > [!FLAG] **Needs human review**: this section ends Fuji as Mr. Fuji of Lavender,
 > escaping Rocket in penance; the clone-family era in the alcohol timeline above has
-> him sober and fathering a new Ambertwo for Giovanni. Both could be phases of one
-> arc, but no page orders them. Flagged 2026-12-10.
+> him working on a new Ambertwo for Giovanni as a bitter, openly drunk scientist.
+> Both could be phases of one arc, but no page orders them. Flagged 2026-12-10.
 
 ## Psychological Analysis
 Fuji's grief over Amber was real. Losing his daughter to a wartime disaster while he was absent is not a character flaw. But he was already gone before the story starts --- the scale of the lab, the years of experiments, the Team Rocket alliance. What looks like corruption happening in front of us is a mask coming off, not a fall from grace. He stopped being who he was long before Amber woke up.

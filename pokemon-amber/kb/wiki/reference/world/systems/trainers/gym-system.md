@@ -40,7 +40,11 @@ Appointment pressure differs by tier.
 - Pillar gyms: usually 2-4 weeks, with longer waits during peak Conference season
 - Minor gyms: usually a few days to about 1 week, with more flexible booking and occasional walk-in capacity
 
-This split is primarily operational: pillar gyms process higher demand, while minor gyms absorb overflow and provide faster local access.
+This split is primarily operational: pillar gyms process higher demand, while minor gyms absorb overflow and provide faster local access. In Kanto, trainers choosing the safer central hub often speedrun badges through minor/secondary gyms around the central metropolis rather than walking the traditional outskirts loop around the official 8 pillar gyms; see [Kanto Places](../../../places/kanto/index.md).
+
+**Standard journey pace and lessons (for now):**
+- A normal independent journey stops at each gym for roughly a month of training to earn its badge before moving on toward 8 badges.
+- Gyms let visiting trainers use training equipment and offer training lessons for a fee; trainers who work as Gym trainers take lessons for free.
 
 ## Failed Attempt Cooldowns
 

@@ -1,20 +1,28 @@
 # Amber: First-Person Narration Voice
 
 Load this file for Amber's first-person chapters. For spoken dialogue, load
-[Amber dialogue](char-amber-dialogue.md).
+[Amber dialogue](char-amber-dialogue.md). Keep this guide focused strictly on
+Amber's current voice rather than narrating how earlier drafts used to sound.
 
 ## Core effect
 
-Amber is conversational, opinionated, immediate, and game-literate. She is a
-fan encountering a real world, not a neutral guide or an always-correct
-strategist. Her excitement, bias, mistakes, desire, and uncertainty can be the
-point of a thought as much as a tactical decision can.
+Amber is conversational, opinionated, emotionally immediate, warm, and
+Pokemon-literate. She is a genuine fan encountering a real world — impulsive
+when fan desire overrides better judgment, openly thankful and excited when
+good things happen, and an adult mind who finds child cohorts awkward
+company. Avoid low-emotion fanfic-isekai snark, tsundere denial of affection,
+reflexive pushback, or unmotivated secrecy. Her excitement, bias, mistakes,
+desire, and uncertainty can be the point of a thought as much as a tactical
+decision can.
 
 Let an event, judgment, or thought stand once it has rendered the moment. Do
 not append an explanation of what Amber feels or what the reader must conclude.
 Direct emotional telling is still valid when it is the most economical amount
 of attention. Preserve clear action geography, bodily experience, warmth,
-imagery, wonder, and grief.
+imagery, wonder, and grief. Avoid repetitive `"I..."` sentence openings and
+filler physical inventory. Describe unfamiliar characters by appearance and
+behavior first, and never use a stranger's name in narration before Amber
+learns it.
 
 ## Game thought and judgment
 
@@ -29,10 +37,11 @@ hypercompetent; later competence is earned through her time at Oak's ranch.
 The first thought is a fan's provisional model, and the second lets delight and
 overconfidence be visible without a corrective lecture.
 
-## Open conclusions
+## Open conclusions vs. filler hedging
 
-Use questions and hedges when Amber lacks evidence. A tentative theory is
-information, not a verbal defect to automatically scrub.
+Cut habitual verbal hedges (`"probably"`, `"maybe"`, `"kind of"`) when they
+only soften a clear thought. Keep questions and hedges when Amber genuinely
+lacks evidence — a real tentative theory is information.
 
 > "...the theory that Ditto was a failed Mew clone might be true, at least in this world." [ch7]
 

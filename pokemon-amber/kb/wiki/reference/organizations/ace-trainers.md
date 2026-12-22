@@ -11,7 +11,7 @@
 
 ## Roles and Opportunities
 
-- Government support: Frequently contracted for emergency response or special operations
+- Government support: Frequently contracted for emergency response or special operations (for example, Brandon at `[ch17.5 draft]` is an Ace Trainer who captured one of the three awakened Regis and accepted a part-time auxiliary role helping the [International Police](international-police.md))
 - Gym leadership: Eligible for consideration as gym leaders (not guaranteed; leaders are not always the strongest)
 - Elite Four candidacy: Holding 8 Elite Badges (from pillar gyms) qualifies a trainer for consideration (rare)
 - League seeding: Preferential seeding and invitations in the ACE tournament

@@ -73,6 +73,7 @@ Levels exist within each tier. A **provisional trainer visa** (new applicant, fi
 
 ## League & Badges (Inter‑Region)
 
+- Gym badges are a Big-4 regional tradition rather than a worldwide standard; see [Badge System](badge-system.md) and [Paldean Knighthood](../../society/paldea-knighthood.md).
 - Badges never expire and are cross‑recognized among the Big 4. A mixed set (e.g., 5 Kanto + 3 Hoenn) qualifies a junior for that year’s conference in their current region of residence.
 - Seeding considers badge prestige/region but does not invalidate cross‑region collections.
 

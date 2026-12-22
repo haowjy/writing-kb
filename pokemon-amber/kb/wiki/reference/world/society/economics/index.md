@@ -21,6 +21,10 @@
 ### Gym Services ([Chapter 5](https://github.com/haowjy/pokemon-amber/blob/main/story/ch5/chapter5.md) - Celadon Gym)
 - Gym League Challenge Spectator Pass: ₽10
 - Training Facilities Day Pass: ₽40
+- Gym training lessons (for now): Gyms offer paid lessons to visiting trainers, free for their own Gym trainers. See [Gym System](../../systems/trainers/gym-system.md).
+
+### Pharmaceuticals & Rare Supplements
+- **HP UP:** ₽9,800 per bottle at the Celadon Department Store ([ch9]); a rare pharmaceutical that permanently raises a Pokemon's HP. See [Celadon Gym](../../../places/kanto/celadon/celadon-gym.md).
 
 Notes:
 - Standard and Elite challenge administration is a subsidized public service; pricing is handled at reception if applicable and is not lobby‑posted.
@@ -61,6 +65,7 @@ Notes:
 - Elite A/B specialists: ₽30,000+/month
 
 **Other Trainer Income:**
+- **Battle wagers:** Official Pokemon-world tradition (matching the games). Every trainer battle --- including official matches --- carries an above-board wager between the competing trainers, with no need for underground gambling pits. Trainers who win more often than they lose supplement their income through battle wagers instead of taking wilderness odd jobs.
 - Ranger salary: Government-funded, stable (estimated ₽3,000-9,000/month based on rank)
 - League Tournament prizes: Varies widely (local tournaments ₽500-5,000, major events ₽10,000+)
 - Gym trainer salary: Estimated ₽1,500-4,000/month depending on gym and rank

@@ -31,6 +31,7 @@ The full Mewtwo thread — its relationship to Amber, Ditto, Fuji's legacy, and 
 - Holds grudges; interprets threats through a human cognitive frame
 - Recognizes "Amber" — exhibits protective/curious behavior rather than aggression
 - Escaped Fuji's lab, beneath a mansion, at the moment of awakening (ch1); the chapters don't place the lab on Cinnabar
+- Leaves strange psychic disturbances and occasional clashes with Team Rocket patrols across Kanto after ch1, quietly tracked by both Team Rocket and [Lance](../../humans/lance.md)
 - Whereabouts during Amber's journey: largely unknown until the future Unova / Genesect crisis
 
 ## Mewtwo #2: The Corrected Version
@@ -56,7 +57,9 @@ The clones are accelerated but the project takes years, running in the backgroun
 
 Not mind control. Not indoctrination. **Family.**
 
-Mewtwo #2 fights for Giovanni the way any child fights for their parent. The worldview — Kanto was wronged, the old system is corrupt, we're building something better — comes through the relationship, absorbed the way children absorb their parents' beliefs. Through dinner-table conversation, through watching how Giovanni moves through the world, through growing up inside the cause.
+Giovanni raises Mewtwo #2 inside a genuine family, with real care, identity, purpose, respect, and agency — the way a skilled regime uses propaganda, but felt from the inside — so its loyalty is deeply held and harder to break than any chain.
+
+Mewtwo #2 fights for Giovanni the way any child fights for their parent. The worldview — Kanto was wronged, the old system is corrupt, we're building something better — comes through the relationship, absorbed the way children absorb their parents' beliefs through dinner-table conversation, watching how Giovanni moves through the world, and growing up inside the cause.
 
 Giovanni provides what Mewtwo #1 never had: identity, purpose, respect, and genuine relationship. Mewtwo #2 isn't a slave. It's a true believer. And true belief is harder to break than any chain.
 
@@ -82,7 +85,7 @@ See [Giovanni](../../humans/giovanni.md) and [The Mewtwo Thread](../../../../pla
 
 ## Cross-Refs
 
-- `wiki/reference/characters/humans/dr-fuji.md` — creation, Project Chimera
-- `wiki/reference/characters/humans/amber-mc.md` — shared origin, Mew DNA
-- `wiki/reference/characters/pokemon/amber-team/ditto.md` — the third product
-- `wiki/reference/world/systems/aura.md` — Mew DNA capacity
+- [Dr. Fuji](../../humans/dr-fuji.md) — creation, Project Chimera
+- [Amber](../../humans/amber-mc.md) — shared origin, Mew DNA
+- [Ditto](../amber-team/ditto.md) — the third product
+- [Aura](../../../world/systems/aura.md) — Mew DNA capacity

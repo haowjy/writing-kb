@@ -17,6 +17,13 @@ Viridian is a Kanto-separatist stronghold near the Indigo corridor and Plateau. 
 
 Giovanni leaves on a conventional trainer journey, proves himself in battle, and takes the Gym through a publicly defensible sanctioned challenge against an interim or caretaker leader with local support. He does not inherit it.
 
+## Appearance, Demeanor, and Operating Style
+
+- **Appearance and companion:** Sharp tailored suit, composed executive bearing, and **Persian always at his side** (for now).
+- **Scary listener and persuader:** Giovanni reads rooms and lets people talk themselves into his hand instead of delivering grand speeches. In the Viridian detention cell he restrains [Blaine](blaine.md)'s fury with one calm hand, respects the limits of what he actually knows, and handles Fuji pragmatically without getting drawn into an artificial debate over love versus loyalty.
+- **Public persona and military leadership (for now):** Projects a populist, business-developer public persona while running Viridian's Gym and modernization programs. For now, his later military leadership echoes Napoleon — personal propaganda and direct front-line combat presence, eventually undermined by overwork and distrust of subordinates.
+- **Impromptu testing (planned, ch26):** After the Route 2 dungeon exit he intercepts the witnesses without introducing himself, attacks with Nidoking as a test, then reveals he is Viridian's Gym Leader; see the chapter 26 plan. He is never seen beside Rocket personnel and never admits knowledge of the operation.
+
 ## Political Model
 
 Madame Boss taught Giovanni that finance and logistics make political action possible. He later concludes that money alone cannot hold a movement: it needs broad popular support and the commitment, alignment, co-option, or neutralization of decisive institutions and powerful stakeholders. He treats the old separatists' pressure on an unconvinced Oak as a foundational mistake; Oak should have been fully persuaded before he was made to lead. He does not demand literal unanimity, and his precise private blame of Oak versus the old leadership remains open.
@@ -39,9 +46,13 @@ His coalition includes corrupt officials, nationalists, careerists, honest suppo
 
 ## Fuji and Mewtwo
 
-Giovanni gives Fuji broad scientific autonomy, funding, facilities, and latitude in exchange for research and capabilities that strengthen Rocket and Kanto when needed. Fuji's resurrection work is knowingly permitted within that autonomy, not a narrowly commissioned Rocket objective. Useful work is expected to benefit Rocket/Kanto, and secrecy is an implicit constraint. Giovanni is structurally culpable for enabling Fuji, while Fuji's later Pallet violence and personal collapse remain Fuji's own acts.
+Giovanni gives [Dr. Fuji](dr-fuji.md) broad scientific autonomy, funding, facilities, and latitude in exchange for research and capabilities that strengthen Rocket and Kanto when needed. Fuji's resurrection work is knowingly permitted within that autonomy, rather than a narrowly commissioned Rocket objective. Useful work is expected to benefit Rocket/Kanto, and secrecy is an implicit constraint. Giovanni is unmistakably the boss — structurally culpable for enabling Fuji, while Fuji's later Pallet violence and personal collapse remain Fuji's own acts.
 
-After Mewtwo #1 escapes, Giovanni answers Fuji's report that it can reason, desire, and hold grudges: **"Then it can understand reason."** Mewtwo #2 is a genuine loyal partner and true believer raised with care, identity, purpose, respect, and agency; its worldview is formed inside Giovanni's political project, not imposed by mind control.
+### The Clone Family
+
+After Mewtwo #1 escapes, Giovanni answers Fuji's report that it can reason, desire, and hold grudges: **"Then it can understand reason."** For Mewtwo #2, Giovanni weaponizes human connection the way a skilled regime uses propaganda: raising it with real care, identity, purpose, respect, and agency inside his political project so it becomes a genuine loyal partner and true believer rather than a mind-controlled slave.
+
+Giovanni uses the same leverage on Fuji, controlling the facilities, purpose, and latitude that pull Fuji back into work. How Fuji's later clone-family involvement fits with his ch17.5 collapse and Lavender Town penance remains flagged for review on [Dr. Fuji](dr-fuji.md#after-the-detention-block-drafting).
 
 ## Settled End Direction; Open Route
 

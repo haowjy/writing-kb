@@ -32,7 +32,7 @@ Chronological, reader-focused summary of events so far. Citations link to `story
 ## Story Timeline (Chapter Summaries)
 
 ### Chapter 1 - Truck-kun Strikes Again ([Summary](https://github.com/haowjy/pokemon-amber/blob/main/story/ch1/summary.md))
-- An adult protagonist dies in her world (truck accident) and awakens as Amber Fuji, a cloned child, inside a lab tank during Mewtwo's escape.
+- A college student (prior-life gender intentionally kept unknown) dies in their old world stepping into traffic while chasing a Shadow Mewtwo raid in Pokemon Go (truck accident) and awakens as Amber Fuji, a cloned child, inside a lab tank during Mewtwo's escape.
 - Dr. Fuji rescues Amber from a collapsing facility amid alarms, broken glass, and chaos.
 - Mewtwo locks eyes with Amber before blasting out; an Arcanine charges in the confusion.
 - Shattered clone tanks and Fuji’s bleeding suit frame the escape into a hidden mansion.

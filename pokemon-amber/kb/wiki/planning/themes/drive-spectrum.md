@@ -31,6 +31,8 @@ Drive is a force. It can:
 
 The important question is not whether ambition is good or bad. The important question is what the character wants greatness for, and what they become while pursuing it.
 
+**Villain psychology (for now):** Extreme or fanatical antagonists usually hold an underlying belief (such as acting `"for the nation"`) that convinces them what they are doing is good or right, rather than committing large-scale atrocities out of cartoon villainy. (By contrast, personal violence like Fuji's stems from grief and drunkenness rather than ideology.)
+
 ## Useful Fields
 
 For any major character, track:
