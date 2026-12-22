@@ -90,7 +90,7 @@ Fuji's drinking tracks one variable: whether he has a purpose. When he has one, 
 | Team Rocket years (~12y) | **Sober.** Composed, competent | Giovanni: lab, funding, and autonomy that permits his resurrection work |
 | Ch 6 --- Ch 17 | Relapse, escalating | Surveillance photos of Delia with Stephen |
 | After Ch 17.5 / later Rocket era (drafting) | Openly drunk, high-functioning alcoholic scientist | Losing Amber: arrested, stripped of Ditto, and recognizing she is a failed clone he cannot fix |
-| Clone-family era (+5-10y, drafting — see flags below) | Volatile / Rick Sanchez-style high-functioning drunk scientist (does brilliant work drunk and wrecks things drunk) | Giovanni's new Ambertwo / Mewtwo #2 program |
+| Clone-family era (+5-10y, drafting — see the flag below) | Volatile / Rick Sanchez-style high-functioning drunk scientist (does brilliant work drunk and wrecks things drunk) | Giovanni's new Ambertwo / Mewtwo #2 program |
 
 **Basement years.** Obsessive research by day, alcohol by night. The violence grew out of the drinking in stages: withdrawal, verbal cruelty, and finally hitting Delia. She left and filed.
 
@@ -147,7 +147,7 @@ Purpose is Fuji's real dependency, and alcohol floods in whenever the supply get
 **Resources:**
 - Access to Team Rocket funding and facilities
 - Forged identity documents for Amber ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
-- A vial of the experimental strength-augmentation serum created by the late Dr. Kihara (provisionally named in ch6 — an assistant-invented placeholder still awaiting author approval). Kihara is dead and the research data was destroyed; Kihara had given Fuji one of his prototype vials [ch6]. After the Pallet attack the vial's last drops are with Oak, who sends a sample to the League [ch17.5]. See [Pokemon Augmentation Technologies](../../world/technology/pokemon-augmentation.md).
+- A vial of the experimental strength-augmentation serum created by the late Dr. Kihara (placeholder name in ch6; to be replaced). Kihara is dead and the research data was destroyed; Kihara had given Fuji one of his prototype vials [ch6]. After the Pallet attack the vial's last drops are with Oak, who sends a sample to the League [ch17.5]. See [Pokemon Augmentation Technologies](../../world/technology/pokemon-augmentation.md).
 
 ## Status
 Arrested after the Pallet attack [ch17]. Oak gives Fuji's Ditto to Amber [ch17]; the Magmar is dead [ch16]. In a Viridian detention cell, Giovanni and Blaine visit him; Blaine sets his own Magmar on him for wasting the one Fuji borrowed. Hours later the detention block explodes, and Lance glimpses a man vanish into an alley [ch17.5]. Not yet on the page (drafting): Fuji is publicly declared dead in the explosion and Giovanni keeps him off the books; see [After the detention block](#after-the-detention-block-drafting).
@@ -158,13 +158,8 @@ None of this is on the page yet. Giovanni's "Let's just make him disappear for n
 
 - **Off the books.** Fuji is moved to a Rocket-aligned black site under a new identity, with handlers only and no outside contact. He is kept because he still has usable genius: he supplies frameworks for the second Mewtwo program (see [Mewtwo / Ambertwo](../../../planning/saga-threads/mewtwo-ambertwo.md), which leaves the extent of his part open). If he turns erratic, Rocket would kill him for real and keep the public story.
 - **Black-site years.** His research slows and he turns reflective and guilt-driven, writing letters he never sends about ethics, Amber and ending cycles.
-- **Turn and escape.** Something turns him against the work; what triggers it is not chosen. He uses Rocket's own paperwork to vanish and settles in Lavender Town as **Mr. Fuji**, caring for orphaned Pokemon as penance.
+- **Turn and escape.** For now, the Giovanni years come first and Lavender Town last. What turns him against the work is not chosen. One possibility: he has to take care of a young girl who isn't his "daughter". Afterward he uses Rocket's own paperwork to vanish and settles in Lavender Town as **Mr. Fuji**, caring for orphaned Pokemon as penance.
 - **Late reveal.** Much later, a small confirmation (a phrase, a scar, handwriting) shows the reader he survived and recasts his reported death.
-
-> [!FLAG] **Needs human review**: this section ends Fuji as Mr. Fuji of Lavender,
-> escaping Rocket in penance; the clone-family era in the alcohol timeline above has
-> him working on a new Ambertwo for Giovanni as a bitter, openly drunk scientist.
-> Both could be phases of one arc, but no page orders them. Flagged 2026-12-10.
 
 ## Psychological Analysis
 Fuji's grief over Amber was real. Losing his daughter to a wartime disaster while he was absent is not a character flaw. But he was already gone before the story starts --- the scale of the lab, the years of experiments, the Team Rocket alliance. What looks like corruption happening in front of us is a mask coming off, not a fall from grace. He stopped being who he was long before Amber woke up.

@@ -52,7 +52,7 @@ Giovanni gives [Dr. Fuji](dr-fuji.md) broad scientific autonomy, funding, facili
 
 After Mewtwo #1 escapes, Giovanni answers Fuji's report that it can reason, desire, and hold grudges: **"Then it can understand reason."** For Mewtwo #2, Giovanni weaponizes human connection the way a skilled regime uses propaganda: raising it with real care, identity, purpose, respect, and agency inside his political project so it becomes a genuine loyal partner and true believer rather than a mind-controlled slave.
 
-Giovanni uses the same leverage on Fuji, controlling the facilities, purpose, and latitude that pull Fuji back into work. How Fuji's later clone-family involvement fits with his ch17.5 collapse and Lavender Town penance remains flagged for review on [Dr. Fuji](dr-fuji.md#after-the-detention-block-drafting).
+Giovanni uses the same leverage on Fuji, controlling the facilities, purpose, and latitude that pull Fuji back into work. For now, these years come before Fuji's escape to Lavender Town; see [Dr. Fuji](dr-fuji.md#after-the-detention-block-drafting).
 
 ## Settled End Direction; Open Route
 

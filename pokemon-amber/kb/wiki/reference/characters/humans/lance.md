@@ -69,7 +69,7 @@ know its methods or full membership. Lance's representation and authority remain
 open.
 
 - **Sinnoh leadership:** Lance already knows Sinnoh's reigning Champion, Palmer; they recognize each other without introductions, and Palmer formally welcomes him at the treaty session hosted in Sinnoh [ch17.5]. Cynthia, Sinnoh's unusually young Elite Four member and a mythology specialist, attends; her introduction is planned but not yet on the page (the draft's on-page introduction was cut).
-- **International Police contacts:** Brandon, who reports on the Hoenn Regi giants, is a highly capable but otherwise ordinary Ace Trainer who caught one of the three and accepted an auxiliary International Police field role, rather than a famed established explorer (ch17.5 plan; the briefing introduces him simply as `"An explorer named Brandon"` [ch17.5]).
+- **International Police contacts:** Brandon, an explorer who caught one of the three Hoenn Regi giants (`"An explorer named Brandon"` [ch17.5]), accepts an auxiliary International Police field role. For now he is also an [Ace Trainer](../../organizations/ace-trainers.md), and not yet famous.
 
 ## Open Questions
 

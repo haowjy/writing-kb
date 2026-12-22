@@ -100,6 +100,8 @@ Final badge push. Amber grinding toward 8, disruptions continuing. Kyle partners
 ---
 
 ### Arc 4 — 4Ever
+**Order undecided:** 4Ever may come before the first Conference, as written here, or after it. If after, Amber still has Charcadet at the Conference.
+
 **Amber age:** 14 | **Region:** Indigo (Kanto — forest near Pallet region)
 
 Teddiursa faints in the forest — fainted Pokemon cannot be recalled, Amber forced to flee. Rejects professional rescue services. Returns alone to find Teddiursa. Runs into Sam and Celebi instead. Gets swept into the 4Ever plot.
@@ -174,7 +176,7 @@ The original trainer who abandoned Trapinch may be in the conference. That confr
 ### Arcs 10–11 — Alonso / Mystery Dungeon Adventurer Interval
 **Amber age:** approximately 16–18 | **Region:** cross-regional Mystery Dungeon expeditions
 
-After Hoenn and Ceruledge's reunion, Amber travels with Alonso for roughly two years. This is an active exploration and team-development phase, not a blank jump. It supplies the mature rotating roster, Dungeon knowledge, legendary-scale field experience, and Mega competence needed for Sinnoh.
+After Hoenn and Ceruledge's reunion, Amber travels with Alonso for roughly two years. This is an active exploration and team-development phase, not a blank jump. It supplies the mature rotating roster, Dungeon knowledge, and legendary-scale field experience needed for Sinnoh. When Amber can use Mega Evolution on purpose is undecided (see [the adventurer interval](arcs/10-11-adventurer-interval/overview.md)).
 
 See: [Adventurer interval](arcs/10-11-adventurer-interval/overview.md)
 

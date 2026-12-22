@@ -32,7 +32,7 @@ replacing local police, [Rangers](ranger-union.md), or adventurers.
   Unova are traveling into the four regions and stealing trained Pokemon to
   release them; Hoenn environmental radicals are obstructing Mystery Dungeon
   surveys. Sinnoh has no active evil-team crisis yet.
-- **Brandon (auxiliary):** Brandon is currently an ordinary [Ace
+- **Brandon (auxiliary):** Brandon is an explorer and, for now, also an [Ace
   Trainer](ace-trainers.md) (not yet an established Frontier Brain) who
   captured one of the three awakened Regis and accepted a part-time auxiliary
   role helping the International Police when he can, noting that capturing the
