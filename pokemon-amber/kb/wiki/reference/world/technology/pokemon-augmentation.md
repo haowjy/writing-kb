@@ -6,7 +6,7 @@ status: drafting
 
 These are three distinct technologies. Do not treat their shared interest in Pokemon strength as a shared origin, mechanism, or safety profile.
 
-> **Status and provenance:** This page records settled planning direction, not published canon. The serum's now-dead creator is Dr. Kihara [ch6]. The serum's formal research name, intended purpose, and full history remain open.
+> **Status and provenance:** This page records settled planning direction, not published canon. The serum's now-dead creator is Dr. Kihara [ch6]; the name is a placeholder and may change. The serum's formal research name, intended purpose, and full history remain open.
 
 ## X Attack: regulated temporary enhancement
 
