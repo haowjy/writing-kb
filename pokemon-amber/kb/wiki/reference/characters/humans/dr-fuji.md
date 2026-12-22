@@ -158,7 +158,7 @@ None of this is on the page yet. Giovanni's "Let's just make him disappear for n
 
 - **Off the books.** Fuji is moved to a Rocket-aligned black site under a new identity, with handlers only and no outside contact. He is kept because he still has usable genius: he supplies frameworks for the second Mewtwo program (see [Mewtwo / Ambertwo](../../../planning/saga-threads/mewtwo-ambertwo.md), which leaves the extent of his part open). If he turns erratic, Rocket would kill him for real and keep the public story.
 - **Black-site years.** His research slows and he turns reflective and guilt-driven, writing letters he never sends about ethics, Amber and ending cycles.
-- **Turn and escape.** For now, the Giovanni years come first and Lavender Town last. What turns him against the work is not chosen. One possibility: he has to take care of a young girl who isn't his "daughter". Afterward he uses Rocket's own paperwork to vanish and settles in Lavender Town as **Mr. Fuji**, caring for orphaned Pokemon as penance.
+- **Turn and escape.** For now, the Giovanni years come first and Lavender Town last. What turns him against the work is not chosen. One possibility: he has to take care of a real young girl, not a clone and not his "daughter". Afterward he uses Rocket's own paperwork to vanish and settles in Lavender Town as **Mr. Fuji**, caring for orphaned Pokemon as penance.
 - **Late reveal.** Much later, a small confirmation (a phrase, a scar, handwriting) shows the reader he survived and recasts his reported death.
 
 ## Psychological Analysis
