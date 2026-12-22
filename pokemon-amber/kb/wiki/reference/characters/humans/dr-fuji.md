@@ -147,7 +147,7 @@ Purpose is Fuji's real dependency, and alcohol floods in whenever the supply get
 **Resources:**
 - Access to Team Rocket funding and facilities
 - Forged identity documents for Amber ([Ch.6](https://github.com/haowjy/pokemon-amber/blob/main/story/ch6/chapter6.md))
-- A vial of the experimental strength-augmentation serum created by the late Dr. Kihara (placeholder name in ch6; to be replaced). Kihara is dead and the research data was destroyed; Kihara had given Fuji one of his prototype vials [ch6]. After the Pallet attack the vial's last drops are with Oak, who sends a sample to the League [ch17.5]. See [Pokemon Augmentation Technologies](../../world/technology/pokemon-augmentation.md).
+- A vial of the experimental strength-augmentation serum created by the late Dr. Laurent (still "Dr. Kihara" in ch6 until that chapter is updated). Laurent is dead and the research data was destroyed; Laurent had given Fuji one of her prototype vials [ch6]. After the Pallet attack the vial's last drops are with Oak, who sends a sample to the League [ch17.5]. See [Pokemon Augmentation Technologies](../../world/technology/pokemon-augmentation.md).
 
 ## Status
 Arrested after the Pallet attack [ch17]. Oak gives Fuji's Ditto to Amber [ch17]; the Magmar is dead [ch16]. In a Viridian detention cell, Giovanni and Blaine visit him; Blaine sets his own Magmar on him for wasting the one Fuji borrowed. Hours later the detention block explodes, and Lance glimpses a man vanish into an alley [ch17.5]. Not yet on the page (drafting): Fuji is publicly declared dead in the explosion and Giovanni keeps him off the books; see [After the detention block](#after-the-detention-block-drafting).

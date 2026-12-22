@@ -6,7 +6,7 @@ status: drafting
 
 These are three distinct technologies. Do not treat their shared interest in Pokemon strength as a shared origin, mechanism, or safety profile.
 
-> **Status and provenance:** This page records settled planning direction, not published canon. "Dr. Kihara," the serum's now-dead creator, is a placeholder name in [ch6] that will be replaced. The serum's formal research name, intended purpose, and full history remain open.
+> **Status and provenance:** This page records settled planning direction, not published canon. The serum's now-dead creator is **Dr. Laurent**, after Dr. Ann Laurent of *Detective Pikachu*, who made the R serum from Mewtwo's cells; [ch6] still says "Dr. Kihara" until that chapter is updated. Only the name is borrowed so far: whether this serum also comes from Mewtwo or Mew cells is open. The serum's formal research name, intended purpose, and full history remain open.
 
 ## X Attack: regulated temporary enhancement
 
@@ -16,7 +16,7 @@ Silph may manufacture or distribute X Attack under license, including regional p
 
 ## Experimental strength-augmentation serum: profound and unsafe
 
-Dr. Kihara, now dead, created an experimental serum with Fuji as a close collaborator. It can produce a profound but unpredictable increase in strength. Known or observed risks include grotesque deformation, suppression or override of normal fainting, and death on defeat rather than fainting. Partial evolutionary anatomy is an observed side effect; it does not establish the serum's intended purpose or classify it as forced evolution.
+Dr. Laurent, now dead, created an experimental serum with Fuji as a close collaborator. It can produce a profound but unpredictable increase in strength. Known or observed risks include grotesque deformation, suppression or override of normal fainting, and death on defeat rather than fainting. Partial evolutionary anatomy is an observed side effect; it does not establish the serum's intended purpose or classify it as forced evolution.
 
 Fuji did not create the serum; the dead researcher gave him a prototype vial [ch6]. Blaine already knew about the serum and had pre-approved emergency use of it on his loaned Magmar; Blaine's anger in [ch17.5 draft] is over Fuji wasting his Magmar on a private feud, not over unauthorized use of the serum. After the Pallet attack the vial's last drops are with Oak, who sends a sample to the League [ch17.5 draft]. It is not X Attack. See [Dr. Fuji](../../characters/humans/dr-fuji.md).
 
@@ -33,7 +33,7 @@ Sebastian's Rocket research remotely induces evolution through radio waves. It i
 | Technology | Origin / custody | Effect on fainting | Relationship to evolution |
 | --- | --- | --- | --- |
 | X Attack | Viridian Gym / Giovanni-company; Silph may manufacture or distribute under license | Normal fainting intact | Not forced evolution |
-| Experimental serum | Created by Dr. Kihara; Fuji's vial, now with Oak and the League | Can suppress or override fainting; defeat can be fatal | Partial anatomy is a side effect, not an established intent or classification |
+| Experimental serum | Created by Dr. Laurent; Fuji's vial, now with Oak and the League | Can suppress or override fainting; defeat can be fatal | Partial anatomy is a side effect, not an established intent or classification |
 | Radio-wave research | Sebastian / Rocket | Not established here | Remotely induces evolution |
 
 ## Cross-References
